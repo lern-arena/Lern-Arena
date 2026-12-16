@@ -2,217 +2,353 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>EDV-Lern-Arena</title>
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EDV-Lern-Arena | Lern-Arena</title>
 
-    body {
-      margin: 0;
-      min-height: 100vh;
-      font-family: Arial, sans-serif;
-      background: linear-gradient(135deg, #101827, #172b3d);
-      color: #f1f5f9;
-    }
+<style>
+:root {
+  --navy: #172b43;
+  --blue: #2865a0;
+  --green: #2b9b79;
+  --background: #f1f4f8;
+  --text: #263548;
+  --muted: #64748b;
+}
 
-    header {
-      text-align: center;
-      padding: 45px 20px 30px;
-    }
+* {
+  box-sizing: border-box;
+}
 
-    header h1 {
-      font-size: clamp(2rem, 5vw, 3.2rem);
-      margin: 0 0 12px;
-      color: #55d6a5;
-    }
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--text);
+  background: var(--background);
+}
 
-    header p {
-      color: #cbd5e1;
-      font-size: 1.05rem;
-      line-height: 1.6;
-    }
+/* Navigation */
 
-    .container {
-      max-width: 1050px;
-      margin: auto;
-      padding: 15px 20px 50px;
-    }
+nav {
+  min-height: 65px;
+  padding: 12px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--navy);
+  color: white;
+}
 
-    .intro {
-      text-align: center;
-      margin-bottom: 30px;
-    }
+.logo {
+  font-size: 1.3rem;
+  font-weight: 750;
+}
 
-    .intro h2 {
-      color: #ffffff;
-    }
+.logo span {
+  color: #75c9ae;
+}
 
-    .intro p {
-      color: #cbd5e1;
-      line-height: 1.6;
-    }
+.nav-link {
+  color: #e2eaf2;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color .2s;
+}
 
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 18px;
-    }
+.nav-link:hover {
+  color: #75c9ae;
+}
 
-    .topic {
-      background: #223449;
-      border: 1px solid #344c63;
-      border-radius: 15px;
-      padding: 24px 18px;
-      text-align: center;
-      transition: transform 0.2s, border-color 0.2s;
-    }
+/* Kopfbereich */
 
-    .topic:hover {
-      transform: translateY(-4px);
-      border-color: #55d6a5;
-    }
+.hero {
+  background: linear-gradient(120deg, #172b43, #274e70);
+  color: white;
+  text-align: center;
+  padding: 58px 20px 65px;
+}
 
-    .topic .emoji {
-      font-size: 2.5rem;
-      margin-bottom: 12px;
-    }
+.hero-label {
+  display: inline-block;
+  padding: 7px 15px;
+  border-radius: 20px;
+  background: rgba(255,255,255,.12);
+  color: #b7e5d5;
+  font-size: .82rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
 
-    .topic h3 {
-      color: #55d6a5;
-      margin: 5px 0 10px;
-    }
+.hero h1 {
+  margin: 19px 0 12px;
+  font-size: clamp(2.4rem, 6vw, 3.8rem);
+  font-weight: 800;
+}
 
-    .topic p {
-      color: #cbd5e1;
-      font-size: 0.95rem;
-      line-height: 1.5;
-      min-height: 45px;
-    }
+.hero p {
+  max-width: 650px;
+  margin: auto;
+  color: #d7e2ee;
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
 
-    .topic button {
-      background: #55d6a5;
-      color: #10251f;
-      border: none;
-      border-radius: 9px;
-      padding: 11px 20px;
-      font-weight: bold;
-      cursor: pointer;
-      margin-top: 8px;
-      opacity: 0.65;
-    }
+/* Inhalt */
 
-    .topic button:disabled {
-      cursor: not-allowed;
-    }
+.container {
+  max-width: 1160px;
+  margin: auto;
+  padding: 38px 22px 55px;
+}
 
-    .back {
-      display: inline-block;
-      margin: 30px 0 0;
-      color: #55d6a5;
-      text-decoration: none;
-      font-weight: bold;
-    }
+.section-heading {
+  margin-bottom: 27px;
+}
 
-    .back:hover {
-      text-decoration: underline;
-    }
+.section-heading h2 {
+  margin: 0 0 8px;
+  font-size: 1.65rem;
+  color: var(--navy);
+}
 
-    footer {
-      text-align: center;
-      color: #94a3b8;
-      padding: 20px;
-      font-size: 0.9rem;
-    }
-  </style>
+.section-heading p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* Themenkarten */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.topic {
+  --accent: #3688bb;
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 250px;
+  padding: 26px 18px 20px;
+  text-align: center;
+  background: white;
+  border: 1px solid #e0e6ed;
+  border-top: 4px solid var(--accent);
+  border-radius: 13px;
+  box-shadow: 0 4px 12px rgba(24, 45, 70, .06);
+  transition: transform .2s, box-shadow .2s;
+}
+
+.topic:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgba(24, 45, 70, .12);
+}
+
+.icon {
+  width: 76px;
+  height: 76px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 15px;
+  border-radius: 18px;
+  background: color-mix(in srgb, var(--accent) 12%, white);
+  color: var(--accent);
+  font-size: 2.5rem;
+}
+
+.topic h3 {
+  margin: 0 0 10px;
+  color: var(--navy);
+  font-size: 1.12rem;
+}
+
+.topic p {
+  flex: 1;
+  margin: 0 0 17px;
+  color: var(--muted);
+  font-size: .93rem;
+  line-height: 1.5;
+}
+
+.status {
+  display: inline-block;
+  padding: 7px 15px;
+  border-radius: 20px;
+  background: #edf2f7;
+  color: #61758b;
+  font-size: .82rem;
+  font-weight: 600;
+}
+
+/* Zurück-Button */
+
+.back {
+  display: inline-block;
+  margin-top: 32px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  background: var(--navy);
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background .2s;
+}
+
+.back:hover {
+  background: #315779;
+}
+
+/* Fußbereich */
+
+footer {
+  padding: 27px 15px;
+  text-align: center;
+  background: #e6ebf1;
+  color: #68798b;
+  font-size: .9rem;
+}
+
+footer strong {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--navy);
+  font-size: 1.15rem;
+}
+
+/* Mobile Ansicht */
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  nav {
+    padding: 13px 17px;
+    flex-wrap: wrap;
+  }
+
+  .hero {
+    padding: 43px 18px 48px;
+  }
+
+  .container {
+    padding: 28px 15px 40px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .topic {
+    min-height: 225px;
+  }
+}
+</style>
 </head>
+
 <body>
 
-  <header>
-    <h1>💻 EDV-Lern-Arena</h1>
-    <p>Entdecke die digitale Welt und erweitere dein Computerwissen!</p>
-  </header>
+<nav>
+  <div class="logo">🏆 Lern-<span>Arena</span></div>
+  <a class="nav-link" href="../index.html">⌂ Startseite</a>
+  <a class="nav-link" href="./">💻 EDV</a>
+</nav>
 
-  <main class="container">
+<header class="hero">
+  <div class="hero-label">Dein digitales Wissenszentrum</div>
+  <h1>💻 EDV-Lern-Arena</h1>
+  <p>
+    Entdecke die digitale Welt und erweitere dein Computerwissen!
+    Von den ersten Grundlagen bis zum Expertenwissen.
+  </p>
+</header>
 
-    <section class="intro">
-      <h2>Wähle deinen Themenbereich</h2>
-      <p>
-        Von den Computer Grundlagen bis zum Expertenwissen:
-        Hier kannst du dein Wissen Schritt für Schritt verbessern.
-      </p>
-    </section>
+<main class="container">
 
-    <section class="grid">
+  <section class="section-heading">
+    <h2>Wähle deinen Themenbereich</h2>
+    <p>
+      Acht spannende Themen warten auf dich.
+      Lerne Schritt für Schritt und werde zum digitalen Profi!
+    </p>
+  </section>
 
-      <div class="topic">
-        <div class="emoji">🖥️</div>
-        <h3>Computer Grundlagen</h3>
-        <p>Hardware, Software und wichtige Computerbegriffe.</p>
-        <button disabled>Bald verfügbar</button>
-      </div>
+  <section class="grid">
 
-      <div class="topic">
-        <div class="emoji">🪟</div>
-        <h3>Windows</h3>
-        <p>Desktop, Dateien, Ordner und Systemeinstellungen.</p>
-        <button disabled>Bald verfügbar</button>
-      </div>
+    <article class="topic" style="--accent:#3688bb">
+      <div class="icon">🖥️</div>
+      <h3>Computer-Grundlagen</h3>
+      <p>Hardware, Software und wichtige Computerbegriffe.</p>
+      <span class="status">Demnächst verfügbar</span>
+    </article>
 
-      <div class="topic">
-        <div class="emoji">📝</div>
-        <h3>Microsoft Word</h3>
-        <p>Texte schreiben, formatieren und Dokumente gestalten.</p>
-        <button disabled>Bald verfügbar</button>
-      </div>
+    <article class="topic" style="--accent:#4782c5">
+      <div class="icon">🪟</div>
+      <h3>Windows</h3>
+      <p>Desktop, Dateien, Ordner und Systemeinstellungen.</p>
+      <span class="status">Demnächst verfügbar</span>
+    </article>
 
-      <div class="topic">
-        <div class="emoji">📊</div>
-        <h3>Microsoft Excel</h3>
-        <p>Tabellen, Formeln, Funktionen und Diagramme.</p>
-        <button disabled>Bald verfügbar</button>
-      </div>
+    <article class="topic" style="--accent:#3975b5">
+      <div class="icon">📝</div>
+      <h3>Microsoft Word</h3>
+      <p>Texte schreiben, formatieren und Dokumente gestalten.</p>
+      <span class="status">Demnächst verfügbar</span>
+    </article>
 
-      <div class="topic">
-        <div class="emoji">📽️</div>
-        <h3>PowerPoint</h3>
-        <p>Präsentationen erstellen und professionell gestalten.</p>
-        <button disabled>Bald verfügbar</button>
-      </div>
+    <article class="topic" style="--accent:#299b70">
+      <div class="icon">📊</div>
+      <h3>Microsoft Excel</h3>
+      <p>Tabellen, Formeln, Funktionen und Diagramme.</p>
+      <span class="status">Demnächst verfügbar</span>
+    </article>
 
-      <div class="topic">
-        <div class="emoji">🌐</div>
-        <h3>Internet</h3>
-        <p>Browser, Suchmaschinen und digitale Kommunikation.</p>
-        <button disabled>Bald verfügbar</button>
-      </div>
+    <article class="topic" style="--accent:#d47743">
+      <div class="icon">📽️</div>
+      <h3>PowerPoint</h3>
+      <p>Präsentationen erstellen und professionell gestalten.</p>
+      <span class="status">Demnächst verfügbar</span>
+    </article>
 
-      <div class="topic">
-        <div class="emoji">🔐</div>
-        <h3>IT-Sicherheit</h3>
-        <p>Passwörter, Datenschutz und sicheres Verhalten im Netz.</p>
-        <button disabled>Bald verfügbar</button>
-      </div>
+    <article class="topic" style="--accent:#2696a8">
+      <div class="icon">🌐</div>
+      <h3>Internet</h3>
+      <p>Browser, Suchmaschinen und digitale Kommunikation.</p>
+      <span class="status">Demnächst verfügbar</span>
+    </article>
 
-      <div class="topic">
-        <div class="emoji">🔌</div>
-        <h3>Netzwerke</h3>
-        <p>WLAN, Router, Verbindungen und Netzwerkwissen.</p>
-        <button disabled>Bald verfügbar</button>
-      </div>
+    <article class="topic" style="--accent:#31936e">
+      <div class="icon">🔐</div>
+      <h3>IT-Sicherheit</h3>
+      <p>Passwörter, Datenschutz und sicheres Verhalten im Netz.</p>
+      <span class="status">Demnächst verfügbar</span>
+    </article>
 
-    </section>
+    <article class="topic" style="--accent:#8066b4">
+      <div class="icon">🔌</div>
+      <h3>Netzwerke</h3>
+      <p>WLAN, Router, Verbindungen und Netzwerkwissen.</p>
+      <span class="status">Demnächst verfügbar</span>
+    </article>
 
-    <a class="back" href="../index.html">← Zurück zur Lern-Arena</a>
+  </section>
 
-  </main>
+  <a class="back" href="../index.html">← Zurück zur Lern-Arena</a>
 
-  <footer>
-    © Lern-Arena – Lernen mit Spaß!
-  </footer>
+</main>
+
+<footer>
+  <strong>Lernen. Spielen. Besser werden.</strong>
+  © Lern-Arena – Deine digitale Lernwelt
+</footer>
 
 </body>
 </html>
-
