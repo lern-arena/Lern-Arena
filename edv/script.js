@@ -1,3 +1,4 @@
+
 const QUESTION_FILES = {
     anfaenger: "fragen/computer-anfaenger.json",
     mittel: "fragen/computer-mittel.json",
@@ -47,7 +48,6 @@ function shuffle(array) {
 }
 
 // Fragen laden
-
 async function loadQuestions() {
     startButton.disabled = true;
     startButton.textContent = "Fragen werden geladen...";
@@ -85,7 +85,6 @@ async function loadQuestions() {
     }
 }
 
-
 // Timer starten
 function startTimer() {
     clearInterval(timerInterval);
@@ -120,15 +119,6 @@ function updateTimerDisplay() {
 // Spiel starten
 function startGame() {
     if (questions.length === 0) return;
-
-function startGame() {
-    if (questions.length === 0) return;
-
-    clearInterval(timerInterval);
-
-    currentQuestion = 0;
-    score = 0;
-    gameActive = true;
 
     clearInterval(timerInterval);
 
