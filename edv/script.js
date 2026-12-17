@@ -277,6 +277,7 @@ function restartGame() {
 }
 
 // Ereignisse
+difficultySelect.addEventListener("change", loadQuestions);
 startButton.addEventListener("click", startGame);
 nextButton.addEventListener("click", nextQuestion);
 restartButton.addEventListener("click", restartGame);
