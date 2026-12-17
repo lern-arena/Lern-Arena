@@ -1,5 +1,9 @@
-
-const QUESTIONS_FILE = "fragen/computer-anfaenger.json";
+const QUESTION_FILES = {
+    anfaenger: "fragen/computer-anfaenger.json",
+    mittel: "fragen/computer-mittel.json",
+    fortgeschritten: "fragen/computer-fortgeschritten.json",
+    experte: "fragen/computer-experte.json"
+};
 
 let questions = [];
 let currentQuestion = 0;
@@ -43,9 +47,20 @@ function shuffle(array) {
 }
 
 // Fragen laden
+
 async function loadQuestions() {
+    startButton.disabled = true;
+    startButton.textContent = "Fragen werden geladen...";
+
     try {
-        const response = await fetch(QUESTIONS_FILE);
+        const selectedDifficulty = difficultySelect.value;
+        const questionFile = QUESTION_FILES[selectedDifficulty];
+
+        if (!questionFile) {
+            throw new Error("Diese Schwierigkeitsstufe ist nicht verfügbar.");
+        }
+
+        const response = await fetch(questionFile);
 
         if (!response.ok) {
             throw new Error("Die Fragen konnten nicht geladen werden.");
@@ -64,10 +79,12 @@ async function loadQuestions() {
 
     } catch (error) {
         console.error(error);
-        startButton.textContent = "Fehler beim Laden der Fragen";
+        questions = [];
+        startButton.textContent = "Fragen konnten nicht geladen werden";
         startButton.disabled = true;
     }
 }
+
 
 // Timer starten
 function startTimer() {
