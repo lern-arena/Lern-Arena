@@ -1,1 +1,114 @@
 
+[
+  {
+    "question": "Wofür steht die Abkürzung CPU?",
+    "answers": [
+      "Central Processing Unit",
+      "Computer Personal Unit",
+      "Central Program Utility",
+      "Control Processing User"
+    ],
+    "correct": 0,
+    "explanation": "Die CPU ist der Prozessor. Sie verarbeitet Befehle und steuert viele Abläufe im Computer."
+  },
+  {
+    "question": "Welche Aufgabe hat der Arbeitsspeicher (RAM)?",
+    "answers": [
+      "Er speichert Daten dauerhaft.",
+      "Er speichert Daten und Programme vorübergehend während der Nutzung.",
+      "Er druckt Dokumente aus.",
+      "Er verbindet den Computer mit dem Internet."
+    ],
+    "correct": 1,
+    "explanation": "Der RAM ist ein kurzfristiger Speicher. Sein Inhalt geht beim Ausschalten normalerweise verloren."
+  },
+  {
+    "question": "Welches Gerät gehört zur Eingabe eines Computers?",
+    "answers": [
+      "Monitor",
+      "Lautsprecher",
+      "Tastatur",
+      "Drucker"
+    ],
+    "correct": 2,
+    "explanation": "Mit der Tastatur gibst du beispielsweise Texte und Befehle in den Computer ein."
+  },
+  {
+    "question": "Welche Aufgabe hat eine Festplatte oder SSD?",
+    "answers": [
+      "Sie zeigt Bilder an.",
+      "Sie speichert Dateien und Programme dauerhaft.",
+      "Sie kühlt den Prozessor.",
+      "Sie steuert die Maus."
+    ],
+    "correct": 1,
+    "explanation": "Festplatten und SSDs speichern Daten dauerhaft, auch wenn der Computer ausgeschaltet ist."
+  },
+  {
+    "question": "Was ist ein Betriebssystem?",
+    "answers": [
+      "Ein Programm zum Schreiben von Briefen",
+      "Eine Art Computermaus",
+      "Die grundlegende Software, die den Computer verwaltet",
+      "Ein Anschluss für USB-Geräte"
+    ],
+    "correct": 2,
+    "explanation": "Ein Betriebssystem wie Windows verwaltet die Hardware und ermöglicht es, Programme auszuführen."
+  },
+  {
+    "question": "Wofür wird ein USB-Anschluss verwendet?",
+    "answers": [
+      "Zum Anschließen von Geräten und Übertragen von Daten",
+      "Nur zum Einschalten des Computers",
+      "Zum Erhöhen der Bildschirmhelligkeit",
+      "Zum Reinigen des Computers"
+    ],
+    "correct": 0,
+    "explanation": "Über USB können beispielsweise Tastaturen, Mäuse und USB-Sticks angeschlossen werden."
+  },
+  {
+    "question": "Was ist ein Monitor?",
+    "answers": [
+      "Ein Speichermedium",
+      "Ein Ausgabegerät zur Anzeige von Bildern und Texten",
+      "Ein Prozessor",
+      "Ein Netzwerkanschluss"
+    ],
+    "correct": 1,
+    "explanation": "Der Monitor zeigt die grafische Ausgabe des Computers an."
+  },
+  {
+    "question": "Welche Aufgabe hat ein Drucker?",
+    "answers": [
+      "Er verarbeitet Berechnungen.",
+      "Er speichert Passwörter.",
+      "Er gibt digitale Inhalte auf Papier aus.",
+      "Er verbindet Computer miteinander."
+    ],
+    "correct": 2,
+    "explanation": "Ein Drucker gibt beispielsweise Texte, Bilder und Dokumente auf Papier aus."
+  },
+  {
+    "question": "Was bedeutet es, einen Computer herunterzufahren?",
+    "answers": [
+      "Alle Dateien werden gelöscht.",
+      "Der Computer wird ordnungsgemäß ausgeschaltet.",
+      "Der Bildschirm wird vergrößert.",
+      "Das Internet wird schneller."
+    ],
+    "correct": 1,
+    "explanation": "Beim Herunterfahren werden laufende Programme beendet und das Betriebssystem fährt den Computer kontrolliert herunter."
+  },
+  {
+    "question": "Welche dieser Komponenten ist ein Eingabegerät?",
+    "answers": [
+      "Maus",
+      "Monitor",
+      "Lautsprecher",
+      "Beamer"
+    ],
+    "correct": 0,
+    "explanation": "Mit der Maus kannst du den Mauszeiger bewegen, klicken und Elemente auswählen."
+  }
+]
+
