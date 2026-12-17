@@ -1,1 +1,334 @@
 
+[
+  {
+    "question": "Was ist der wichtigste Unterschied zwischen RAM und SSD?",
+    "answers": [
+      "RAM speichert Daten dauerhaft, SSD nur vorübergehend.",
+      "RAM ist ein schneller Arbeitsspeicher, SSD speichert Daten dauerhaft.",
+      "Beide haben dieselbe Aufgabe.",
+      "Eine SSD kann nur Bilder speichern."
+    ],
+    "correct": 1,
+    "explanation": "RAM speichert Daten vorübergehend für laufende Programme. Eine SSD speichert Dateien dauerhaft."
+  },
+  {
+    "question": "Welche Aufgabe übernimmt das Mainboard?",
+    "answers": [
+      "Es verbindet die wichtigen Hardware-Komponenten miteinander.",
+      "Es zeigt Bilder auf dem Bildschirm an.",
+      "Es speichert ausschließlich Fotos.",
+      "Es ersetzt das Betriebssystem."
+    ],
+    "correct": 0,
+    "explanation": "Das Mainboard ist die zentrale Platine, auf der wichtige Komponenten miteinander verbunden sind."
+  },
+  {
+    "question": "Warum kann ein Computer langsamer werden, wenn viele Programme gleichzeitig geöffnet sind?",
+    "answers": [
+      "Der Monitor wird überlastet.",
+      "Der Computer verliert automatisch seine Internetverbindung.",
+      "Arbeitsspeicher und Prozessor müssen mehr Aufgaben gleichzeitig bewältigen.",
+      "Die Festplatte wird dadurch automatisch gelöscht."
+    ],
+    "correct": 2,
+    "explanation": "Viele gleichzeitig laufende Programme benötigen Rechenleistung und Arbeitsspeicher."
+  },
+  {
+    "question": "Was bedeutet es, wenn eine Datei komprimiert wird?",
+    "answers": [
+      "Sie wird automatisch verschlüsselt.",
+      "Ihre Größe wird durch ein geeignetes Verfahren verringert.",
+      "Sie wird dauerhaft gelöscht.",
+      "Sie wird in ein Bild umgewandelt."
+    ],
+    "correct": 1,
+    "explanation": "Durch Komprimierung wird der Speicherbedarf einer Datei oder eines Dateipakets reduziert."
+  },
+  {
+    "question": "Welche Aussage über eine SSD ist richtig?",
+    "answers": [
+      "Sie besitzt bewegliche Magnetscheiben.",
+      "Sie arbeitet grundsätzlich langsamer als eine Festplatte.",
+      "Sie speichert Daten mit Flash-Speicher und hat keine beweglichen Teile.",
+      "Sie kann nur in Laptops verwendet werden."
+    ],
+    "correct": 2,
+    "explanation": "SSDs verwenden Flash-Speicher und kommen ohne bewegliche mechanische Teile aus."
+  },
+  {
+    "question": "Was ist ein Gerätetreiber?",
+    "answers": [
+      "Ein Programm, das die Kommunikation zwischen Betriebssystem und Hardware ermöglicht.",
+      "Ein Werkzeug zum Reinigen des Computers.",
+      "Ein Ersatz für den Arbeitsspeicher.",
+      "Ein Programm zum Erstellen von Tabellen."
+    ],
+    "correct": 0,
+    "explanation": "Treiber helfen dem Betriebssystem, angeschlossene Hardware richtig anzusteuern."
+  },
+  {
+    "question": "Was passiert normalerweise beim Formatieren eines USB-Sticks?",
+    "answers": [
+      "Seine Speicherkapazität verdoppelt sich.",
+      "Er erhält eine Dateisystemstruktur und vorhandene Daten können gelöscht werden.",
+      "Er wird automatisch schneller.",
+      "Er wird in eine Festplatte umgewandelt."
+    ],
+    "correct": 1,
+    "explanation": "Beim Formatieren wird ein Dateisystem eingerichtet. Dabei werden vorhandene Daten normalerweise gelöscht."
+  },
+  {
+    "question": "Welche Aufgabe hat ein Betriebssystem?",
+    "answers": [
+      "Es verwaltet Hardware, Programme und Systemressourcen.",
+      "Es ersetzt alle installierten Programme.",
+      "Es sorgt ausschließlich für eine Internetverbindung.",
+      "Es ist nur für die Darstellung von Bildern zuständig."
+    ],
+    "correct": 0,
+    "explanation": "Das Betriebssystem verwaltet die Hardware und stellt die Grundlage für Anwendungen bereit."
+  },
+  {
+    "question": "Was bedeutet Multitasking bei einem Betriebssystem?",
+    "answers": [
+      "Der Computer kann nur eine Aufgabe ausführen.",
+      "Mehrere Programme oder Aufgaben können scheinbar gleichzeitig ausgeführt werden.",
+      "Der Computer arbeitet ohne Prozessor.",
+      "Mehrere Monitore werden automatisch verbunden."
+    ],
+    "correct": 1,
+    "explanation": "Beim Multitasking verwaltet das Betriebssystem mehrere laufende Aufgaben."
+  },
+  {
+    "question": "Was ist der Unterschied zwischen einer Datei und einem Ordner?",
+    "answers": [
+      "Eine Datei enthält Daten, ein Ordner dient zur Organisation von Dateien und Unterordnern.",
+      "Ein Ordner ist immer größer als eine Datei.",
+      "Eine Datei kann nicht gespeichert werden.",
+      "Beide Begriffe bedeuten dasselbe."
+    ],
+    "correct": 0,
+    "explanation": "Dateien enthalten beispielsweise Texte oder Bilder. Ordner helfen dabei, diese übersichtlich zu organisieren."
+  },
+  {
+    "question": "Welche Bedeutung hat die Dateiendung .exe unter Windows?",
+    "answers": [
+      "Sie kennzeichnet normalerweise eine ausführbare Programmdatei.",
+      "Sie kennzeichnet ausschließlich Bilddateien.",
+      "Sie steht für eine Textdatei.",
+      "Sie kennzeichnet eine Audiodatei."
+    ],
+    "correct": 0,
+    "explanation": "EXE-Dateien können Programme oder ausführbare Anwendungen enthalten. Unbekannte EXE-Dateien solltest du nicht einfach starten."
+  },
+  {
+    "question": "Was ist ein Backup?",
+    "answers": [
+      "Eine Kopie wichtiger Daten zur Wiederherstellung.",
+      "Ein Programm zum Erhöhen der Bildschirmauflösung.",
+      "Ein zusätzlicher Prozessor.",
+      "Eine besondere Internetverbindung."
+    ],
+    "correct": 0,
+    "explanation": "Ein Backup ist eine Sicherungskopie, mit der verlorene oder beschädigte Daten wiederhergestellt werden können."
+  },
+  {
+    "question": "Warum ist eine externe Festplatte für Backups sinnvoll?",
+    "answers": [
+      "Sie ersetzt den Arbeitsspeicher.",
+      "Sie ermöglicht eine zusätzliche Speicherung unabhängig vom internen Laufwerk.",
+      "Sie verhindert automatisch jeden Virus.",
+      "Sie macht das Betriebssystem überflüssig."
+    ],
+    "correct": 1,
+    "explanation": "Eine externe Festplatte bietet einen zusätzlichen Speicherort für Sicherungskopien."
+  },
+  {
+    "question": "Was ist der Unterschied zwischen Upload und Download?",
+    "answers": [
+      "Upload bedeutet Herunterladen, Download bedeutet Hochladen.",
+      "Beide Begriffe bedeuten dasselbe.",
+      "Upload überträgt Daten zu einem anderen System, Download lädt Daten auf das eigene Gerät.",
+      "Download funktioniert nur mit Bildern."
+    ],
+    "correct": 2,
+    "explanation": "Beim Upload sendest du Daten beispielsweise ins Internet. Beim Download empfängst du Daten."
+  },
+  {
+    "question": "Was ist eine IP-Adresse?",
+    "answers": [
+      "Eine eindeutige Netzwerkadresse eines Geräts innerhalb eines IP-Netzwerks.",
+      "Ein Passwort für Windows.",
+      "Ein Dateiformat für Bilder.",
+      "Eine Seriennummer des Monitors."
+    ],
+    "correct": 0,
+    "explanation": "IP-Adressen ermöglichen es, Geräte und Daten in IP-Netzwerken zuzuordnen."
+  },
+  {
+    "question": "Welche Aufgabe hat ein Router?",
+    "answers": [
+      "Er erstellt automatisch Dokumente.",
+      "Er leitet Daten zwischen verschiedenen Netzwerken weiter.",
+      "Er ersetzt den Prozessor.",
+      "Er speichert ausschließlich Musik."
+    ],
+    "correct": 1,
+    "explanation": "Ein Router verbindet Netzwerke miteinander und leitet Datenpakete an ihr Ziel weiter."
+  },
+  {
+    "question": "Was bedeutet HTTPS in einer Internetadresse?",
+    "answers": [
+      "Die Verbindung verwendet eine verschlüsselte Übertragung mittels TLS.",
+      "Die Webseite ist garantiert frei von Betrug.",
+      "Die Webseite kann nur mit Windows geöffnet werden.",
+      "Die Verbindung ist immer besonders schnell."
+    ],
+    "correct": 0,
+    "explanation": "HTTPS schützt die Datenübertragung zwischen Browser und Webseite. Es garantiert aber nicht, dass die Webseite vertrauenswürdig ist."
+  },
+  {
+    "question": "Was ist ein Cache im Browser?",
+    "answers": [
+      "Ein Speicher für zwischengespeicherte Daten, die das Laden beschleunigen können.",
+      "Ein Programm zum Erstellen von Passwörtern.",
+      "Eine Art Internetanschluss.",
+      "Ein Werkzeug zum Löschen des Betriebssystems."
+    ],
+    "correct": 0,
+    "explanation": "Der Browser speichert bestimmte Daten zwischen, damit Webseiten später schneller geladen werden können."
+  },
+  {
+    "question": "Was versteht man unter Phishing?",
+    "answers": [
+      "Eine Methode zum Beschleunigen des Computers.",
+      "Einen Betrugsversuch, bei dem persönliche Daten erschlichen werden sollen.",
+      "Eine Technik zum Komprimieren von Dateien.",
+      "Eine Methode zur Datensicherung."
+    ],
+    "correct": 1,
+    "explanation": "Beim Phishing versuchen Kriminelle beispielsweise über gefälschte E-Mails oder Webseiten an Passwörter und andere Daten zu gelangen."
+  },
+  {
+    "question": "Warum sollte man Software aus unbekannten Quellen vermeiden?",
+    "answers": [
+      "Sie benötigt grundsätzlich mehr Speicherplatz.",
+      "Sie kann Schadsoftware enthalten oder Sicherheitsrisiken verursachen.",
+      "Sie funktioniert nur ohne Internet.",
+      "Sie kann keine Updates erhalten."
+    ],
+    "correct": 1,
+    "explanation": "Unbekannte Downloadquellen können manipulierte Programme verbreiten. Nutze möglichst offizielle und vertrauenswürdige Anbieter."
+  },
+  {
+    "question": "Was ist ein Betriebssystem-Update?",
+    "answers": [
+      "Eine Aktualisierung, die Fehler beheben und Sicherheitslücken schließen kann.",
+      "Eine vollständige Löschung aller Dateien.",
+      "Ein Austausch des Monitors.",
+      "Eine automatische Erhöhung des Arbeitsspeichers."
+    ],
+    "correct": 0,
+    "explanation": "Updates verbessern das Betriebssystem und können wichtige Sicherheitsprobleme beheben."
+  },
+  {
+    "question": "Was versteht man unter Cloud-Speicher?",
+    "answers": [
+      "Speicherplatz auf entfernten Servern, auf den über ein Netzwerk zugegriffen wird.",
+      "Ein besonderer Arbeitsspeicher im Prozessor.",
+      "Ein Speicher ausschließlich für Musik.",
+      "Ein zusätzlicher Anschluss am Mainboard."
+    ],
+    "correct": 0,
+    "explanation": "Cloud-Speicher ermöglicht es, Dateien online abzulegen und von verschiedenen Geräten darauf zuzugreifen."
+  },
+  {
+    "question": "Welche Aussage zur Zwei-Faktor-Authentifizierung ist richtig?",
+    "answers": [
+      "Sie verwendet zwei unterschiedliche Passwörter, die man gleichzeitig eingibt.",
+      "Sie ergänzt das Passwort durch einen zweiten Nachweis der Identität.",
+      "Sie macht ein Passwort grundsätzlich unnötig.",
+      "Sie funktioniert nur ohne Internet."
+    ],
+    "correct": 1,
+    "explanation": "Bei der Zwei-Faktor-Authentifizierung wird ein zusätzlicher Nachweis benötigt, zum Beispiel ein Bestätigungscode."
+  },
+  {
+    "question": "Was bedeutet Open-Source-Software?",
+    "answers": [
+      "Der Quellcode ist öffentlich einsehbar und kann gemäß der jeweiligen Lizenz genutzt oder verändert werden.",
+      "Die Software darf niemals verändert werden.",
+      "Die Software funktioniert nur online.",
+      "Die Software ist immer kostenpflichtig."
+    ],
+    "correct": 0,
+    "explanation": "Open-Source-Software stellt ihren Quellcode unter einer entsprechenden Lizenz zur Verfügung."
+  },
+  {
+    "question": "Welche Aufgabe hat eine Grafikkarte?",
+    "answers": [
+      "Sie verarbeitet Daten für die Bild- und Grafikausgabe.",
+      "Sie speichert alle Dokumente dauerhaft.",
+      "Sie steuert ausschließlich die Tastatur.",
+      "Sie ersetzt das Betriebssystem."
+    ],
+    "correct": 0,
+    "explanation": "Die Grafikkarte berechnet und verarbeitet die Darstellung von Bildern, Videos und 3D-Inhalten."
+  },
+  {
+    "question": "Was bedeutet die Auflösung eines Monitors?",
+    "answers": [
+      "Die Anzahl der dargestellten Bildpunkte (Pixel).",
+      "Die Größe des Stromanschlusses.",
+      "Die Geschwindigkeit des Internetanschlusses.",
+      "Die Speicherkapazität des Monitors."
+    ],
+    "correct": 0,
+    "explanation": "Die Auflösung beschreibt, aus wie vielen Bildpunkten das angezeigte Bild besteht."
+  },
+  {
+    "question": "Warum sollte man einen USB-Stick vor dem Abziehen sicher entfernen, wenn das System dies empfiehlt?",
+    "answers": [
+      "Damit laufende Schreibvorgänge abgeschlossen werden können und Datenverlust vermieden wird.",
+      "Damit der Stick mehr Speicherplatz erhält.",
+      "Damit der Computer herunterfährt.",
+      "Damit der USB-Anschluss gereinigt wird."
+    ],
+    "correct": 0,
+    "explanation": "Wenn noch Daten geschrieben werden, kann ein plötzliches Abziehen Dateien beschädigen oder unvollständig speichern."
+  },
+  {
+    "question": "Was ist ein lokales Netzwerk (LAN)?",
+    "answers": [
+      "Ein Netzwerk innerhalb eines begrenzten Bereichs, zum Beispiel eines Hauses oder Büros.",
+      "Ein weltweites Satellitennetzwerk.",
+      "Ein Programm zum Bearbeiten von Bildern.",
+      "Ein spezieller Dateityp."
+    ],
+    "correct": 0,
+    "explanation": "Ein LAN verbindet Geräte innerhalb eines begrenzten geografischen Bereichs miteinander."
+  },
+  {
+    "question": "Was kann passieren, wenn der Arbeitsspeicher vollständig ausgelastet ist?",
+    "answers": [
+      "Programme können langsamer reagieren oder das System kann stärker auf Auslagerung zurückgreifen.",
+      "Der Monitor schaltet automatisch auf eine höhere Auflösung.",
+      "Alle Dateien werden dauerhaft gelöscht.",
+      "Der Prozessor wird automatisch ausgebaut."
+    ],
+    "correct": 0,
+    "explanation": "Wenn wenig freier RAM vorhanden ist, kann das Betriebssystem Daten auf langsamere Speicherbereiche auslagern. Das kann die Leistung beeinträchtigen."
+  },
+  {
+    "question": "Warum ist es sinnvoll, wichtige Daten an mehreren Orten zu sichern?",
+    "answers": [
+      "Damit der Computer schneller startet.",
+      "Damit ein einzelner Defekt oder Verlust nicht alle Sicherungskopien betrifft.",
+      "Damit die Dateien automatisch kleiner werden.",
+      "Damit kein Passwort mehr benötigt wird."
+    ],
+    "correct": 1,
+    "explanation": "Mehrere getrennte Sicherungskopien schützen besser vor Datenverlust, beispielsweise durch Defekte, Diebstahl oder Schadsoftware."
+  }
+]
+
