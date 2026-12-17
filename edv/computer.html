@@ -154,19 +154,37 @@
 <main>
     <div class="quiz-card">
 
-        <section id="startScreen">
-            <h1>Computer-Grundlagen</h1>
-            <p class="subtitle">Schwierigkeitsstufe: Anfänger</p>
 
-            <p>
-                Teste dein Wissen über Computer, Hardware
-                und grundlegende Funktionen.
-            </p>
+    <section id="startScreen">
+        <h1>Computer-Grundlagen</h1>
+        <p class="subtitle">Stelle dein Spiel zusammen</p>
 
-            <button id="startButton" class="main-button" disabled>
-                Fragen werden geladen...
-            </button>
-        </section>
+        <label for="difficultySelect">Schwierigkeitsstufe</label>
+        <select id="difficultySelect">
+            <option value="anfaenger">Anfänger</option>
+            <option value="mittel" disabled>Mittel – demnächst</option>
+            <option value="fortgeschritten" disabled>Fortgeschritten – demnächst</option>
+            <option value="experte" disabled>Experte – demnächst</option>
+        </select>
+
+        <label for="timeSelect">Spielzeit</label>
+        <select id="timeSelect">
+            <option value="60">60 Sekunden</option>
+            <option value="120" selected>120 Sekunden</option>
+            <option value="180">180 Sekunden</option>
+            <option value="0">Ohne Zeitlimit</option>
+        </select>
+
+        <p>
+            Teste dein Wissen über Computer, Hardware
+            und grundlegende Funktionen.
+        </p>
+
+        <button id="startButton" class="main-button" disabled>
+            Fragen werden geladen...
+        </button>
+    </section>
+
 
         <section id="quizScreen" hidden>
             <div class="quiz-info">
