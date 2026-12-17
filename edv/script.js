@@ -121,10 +121,14 @@ function updateTimerDisplay() {
 function startGame() {
     if (questions.length === 0) return;
 
-    if (difficultySelect.value !== "anfaenger") {
-        alert("Diese Schwierigkeitsstufe ist noch nicht verfügbar.");
-        return;
-    }
+function startGame() {
+    if (questions.length === 0) return;
+
+    clearInterval(timerInterval);
+
+    currentQuestion = 0;
+    score = 0;
+    gameActive = true;
 
     clearInterval(timerInterval);
 
