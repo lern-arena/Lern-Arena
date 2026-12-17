@@ -5,6 +5,9 @@ let questions = [];
 let currentQuestion = 0;
 let score = 0;
 let answered = false;
+let timeLeft = 0;
+let timerInterval = null;
+let gameActive = false;
 
 // HTML-Elemente
 const startScreen = document.getElementById("startScreen");
@@ -22,6 +25,10 @@ const nextButton = document.getElementById("nextButton");
 const progress = document.getElementById("progress");
 const scoreDisplay = document.getElementById("score");
 const finalScore = document.getElementById("finalScore");
+const timerDisplay = document.getElementById("timer");
+
+const difficultySelect = document.getElementById("difficultySelect");
+const timeSelect = document.getElementById("timeSelect");
 
 // Fragen zufällig mischen
 function shuffle(array) {
@@ -44,28 +51,69 @@ async function loadQuestions() {
             throw new Error("Die Fragen konnten nicht geladen werden.");
         }
 
-        questions = await response.json();
+        const data = await response.json();
 
-        if (!Array.isArray(questions) || questions.length === 0) {
+        if (!Array.isArray(data) || data.length === 0) {
             throw new Error("Es wurden keine Fragen gefunden.");
         }
+
+        questions = data;
 
         startButton.disabled = false;
         startButton.textContent = "Spiel starten";
 
     } catch (error) {
         console.error(error);
-        startButton.textContent = "Fragen konnten nicht geladen werden";
+        startButton.textContent = "Fehler beim Laden der Fragen";
         startButton.disabled = true;
     }
+}
+
+// Timer starten
+function startTimer() {
+    clearInterval(timerInterval);
+
+    const selectedTime = Number(timeSelect.value);
+
+    if (selectedTime === 0) {
+        timerDisplay.textContent = "∞";
+        return;
+    }
+
+    timeLeft = selectedTime;
+    updateTimerDisplay();
+
+    timerInterval = setInterval(() => {
+        if (!gameActive) return;
+
+        timeLeft--;
+        updateTimerDisplay();
+
+        if (timeLeft <= 0) {
+            endGame(true);
+        }
+    }, 1000);
+}
+
+// Timer-Anzeige aktualisieren
+function updateTimerDisplay() {
+    timerDisplay.textContent = timeLeft + " Sek.";
 }
 
 // Spiel starten
 function startGame() {
     if (questions.length === 0) return;
 
+    if (difficultySelect.value !== "anfaenger") {
+        alert("Diese Schwierigkeitsstufe ist noch nicht verfügbar.");
+        return;
+    }
+
+    clearInterval(timerInterval);
+
     currentQuestion = 0;
     score = 0;
+    gameActive = true;
 
     questions = shuffle(questions);
 
@@ -74,16 +122,20 @@ function startGame() {
     quizScreen.hidden = false;
 
     updateScore();
+    startTimer();
     showQuestion();
 }
 
 // Frage anzeigen
 function showQuestion() {
+    if (!gameActive) return;
+
     answered = false;
 
     const question = questions[currentQuestion];
 
     questionText.textContent = question.question;
+
     progress.textContent =
         `Frage ${currentQuestion + 1} von ${questions.length}`;
 
@@ -93,7 +145,6 @@ function showQuestion() {
     nextButton.hidden = true;
     answersContainer.innerHTML = "";
 
-    // Antworten mischen und richtige Antwort merken
     const shuffledAnswers = shuffle(
         question.answers.map((answer, index) => ({
             text: answer,
@@ -117,7 +168,7 @@ function showQuestion() {
 
 // Antwort überprüfen
 function checkAnswer(selectedIndex, selectedButton) {
-    if (answered) return;
+    if (answered || !gameActive) return;
 
     answered = true;
 
@@ -126,6 +177,10 @@ function checkAnswer(selectedIndex, selectedButton) {
 
     buttons.forEach(button => {
         button.disabled = true;
+
+        if (button.textContent === question.answers[question.correct]) {
+            button.classList.add("correct");
+        }
     });
 
     if (selectedIndex === question.correct) {
@@ -137,19 +192,6 @@ function checkAnswer(selectedIndex, selectedButton) {
     } else {
         selectedButton.classList.add("wrong");
 
-        // Richtige Antwort markieren
-        buttons.forEach(button => {
-            const answerIndex = Array.from(buttons).indexOf(button);
-
-            // Die Antwortposition wird über die gespeicherten Daten ermittelt.
-            const correctAnswer = button.textContent ===
-                question.answers[question.correct];
-
-            if (correctAnswer) {
-                button.classList.add("correct");
-            }
-        });
-
         feedback.textContent =
             "Leider falsch. " + question.explanation;
     }
@@ -160,39 +202,75 @@ function checkAnswer(selectedIndex, selectedButton) {
     updateScore();
 }
 
-// Punktestand aktualisieren
+// Punkte aktualisieren
 function updateScore() {
     scoreDisplay.textContent = score;
 }
 
 // Nächste Frage
 function nextQuestion() {
+    if (!gameActive) return;
+
     currentQuestion++;
 
     if (currentQuestion < questions.length) {
         showQuestion();
     } else {
-        showResult();
+        endGame(false);
     }
 }
 
-// Ergebnis anzeigen
-function showResult() {
+// Spiel beenden
+function endGame(timeExpired = false) {
+    if (!gameActive) return;
+
+    gameActive = false;
+
+    clearInterval(timerInterval);
+
     quizScreen.hidden = true;
     resultScreen.hidden = false;
 
     finalScore.textContent =
         `${score} von ${questions.length * 10} Punkten`;
+
+    const resultMessage = document.getElementById("resultMessage");
+
+    if (resultMessage) {
+        resultMessage.textContent = timeExpired
+            ? "Die Zeit ist abgelaufen!"
+            : "Du hast alle Fragen beantwortet!";
+    }
+}
+
+// Zurück zur Auswahl
+function restartGame() {
+    clearInterval(timerInterval);
+
+    gameActive = false;
+
+    quizScreen.hidden = true;
+    resultScreen.hidden = true;
+    startScreen.hidden = false;
+
+    timerDisplay.textContent =
+        Number(timeSelect.value) === 0
+            ? "∞"
+            : Number(timeSelect.value) + " Sek.";
 }
 
 // Ereignisse
 startButton.addEventListener("click", startGame);
 nextButton.addEventListener("click", nextQuestion);
-restartButton.addEventListener("click", startGame);
+restartButton.addEventListener("click", restartGame);
 
-// Beim Laden der Seite Fragen vorbereiten
+// Beim Laden vorbereiten
 startButton.disabled = true;
 startButton.textContent = "Fragen werden geladen...";
 
-loadQuestions();
+timerDisplay.textContent =
+    Number(timeSelect.value) === 0
+        ? "∞"
+        : Number(timeSelect.value) + " Sek.";
 
+loadQuestions();
