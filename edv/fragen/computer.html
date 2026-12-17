@@ -1,1 +1,211 @@
 
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer-Grundlagen | Lern-Arena</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: "Segoe UI", Arial, sans-serif;
+            color: #e7edf5;
+            background: linear-gradient(135deg, #1b293a, #26384b);
+        }
+
+        header {
+            background: #172b43;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header a {
+            color: #75c9ae;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        main {
+            width: min(700px, 92%);
+            margin: 45px auto;
+        }
+
+        .quiz-card {
+            background: #34465b;
+            border: 1px solid #485d73;
+            border-radius: 16px;
+            padding: 30px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+        }
+
+        h1, h2 {
+            text-align: center;
+            color: #f1f5f9;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #b2c0d0;
+            margin-bottom: 25px;
+        }
+
+        button {
+            font: inherit;
+            cursor: pointer;
+        }
+
+        .main-button {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            margin-top: 20px;
+            border: none;
+            border-radius: 9px;
+            background: #2b9b79;
+            color: white;
+            font-weight: 700;
+        }
+
+        .main-button:hover:not(:disabled) {
+            background: #248466;
+        }
+
+        button:disabled {
+            cursor: not-allowed;
+            opacity: 0.6;
+        }
+
+        .answer-button {
+            display: block;
+            width: 100%;
+            padding: 14px;
+            margin: 10px 0;
+            border: 1px solid #647b92;
+            border-radius: 9px;
+            background: #40546b;
+            color: #f1f5f9;
+            text-align: left;
+        }
+
+        .answer-button:hover:not(:disabled) {
+            background: #506981;
+        }
+
+        .answer-button.correct {
+            background: #236b55;
+            border-color: #42bd91;
+        }
+
+        .answer-button.wrong {
+            background: #873f49;
+            border-color: #d66b78;
+        }
+
+        .quiz-info {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            color: #b2c0d0;
+            font-size: 0.95rem;
+        }
+
+        #questionText {
+            margin: 28px 0;
+            font-size: 1.25rem;
+            line-height: 1.5;
+        }
+
+        #feedback {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 9px;
+            background: #26384b;
+            line-height: 1.5;
+        }
+
+        [hidden] {
+            display: none !important;
+        }
+
+        @media (max-width: 500px) {
+            .quiz-card {
+                padding: 20px;
+            }
+
+            main {
+                margin: 25px auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html">← Zurück zur EDV-Übersicht</a>
+</header>
+
+<main>
+    <div class="quiz-card">
+
+        <section id="startScreen">
+            <h1>Computer-Grundlagen</h1>
+            <p class="subtitle">Schwierigkeitsstufe: Anfänger</p>
+
+            <p>
+                Teste dein Wissen über Computer, Hardware
+                und grundlegende Funktionen.
+            </p>
+
+            <button id="startButton" class="main-button" disabled>
+                Fragen werden geladen...
+            </button>
+        </section>
+
+        <section id="quizScreen" hidden>
+            <div class="quiz-info">
+                <span id="progress">Frage 1 von 10</span>
+                <span>Punkte: <strong id="score">0</strong></span>
+            </div>
+
+            <h2 id="questionText"></h2>
+
+            <div id="answers"></div>
+
+            <div id="feedback" hidden></div>
+
+            <button id="nextButton" class="main-button" hidden>
+                Nächste Frage
+            </button>
+        </section>
+
+        <section id="resultScreen" hidden>
+            <h1>Geschafft!</h1>
+            <p class="subtitle">Dein Ergebnis:</p>
+
+            <h2 id="finalScore">0 von 100 Punkten</h2>
+
+            <button id="restartButton" class="main-button">
+                Noch einmal spielen
+            </button>
+
+            <a href="index.html"
+               style="display:block;text-align:center;margin-top:20px;color:#75c9ae;">
+                Zurück zur EDV-Übersicht
+            </a>
+        </section>
+
+    </div>
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
