@@ -1,0 +1,333 @@
+
+[
+  {
+    "question": "Was ist der Unterschied zwischen einem 32-Bit- und einem 64-Bit-Betriebssystem?",
+    "answers": [
+      "Ein 64-Bit-System kann grundsätzlich größere Speicherbereiche adressieren und passende 64-Bit-Programme ausführen.",
+      "Ein 64-Bit-System hat immer die doppelte Geschwindigkeit.",
+      "Ein 32-Bit-System kann keine Festplatten verwenden.",
+      "Ein 64-Bit-System benötigt grundsätzlich kein RAM."
+    ],
+    "correct": 0,
+    "explanation": "Die Architektur beeinflusst unter anderem die Speicheradressierung und die unterstützten Programme. Eine Verdopplung der Geschwindigkeit ist damit nicht automatisch verbunden."
+  },
+  {
+    "question": "Welche Aufgabe übernimmt die BIOS- beziehungsweise UEFI-Firmware beim Start eines Computers?",
+    "answers": [
+      "Sie erstellt automatisch Benutzerkonten.",
+      "Sie initialisiert wichtige Hardware und startet den Bootvorgang.",
+      "Sie ersetzt den Arbeitsspeicher.",
+      "Sie lädt ausschließlich den Internetbrowser."
+    ],
+    "correct": 1,
+    "explanation": "UEFI beziehungsweise BIOS führt grundlegende Initialisierungen durch und leitet den Start des Betriebssystems ein."
+  },
+  {
+    "question": "Was beschreibt die POST-Prüfung beim Computerstart?",
+    "answers": [
+      "Eine Prüfung wichtiger Hardware-Komponenten beim Einschalten.",
+      "Eine automatische Sicherung aller Dateien.",
+      "Eine Überprüfung der Internetgeschwindigkeit.",
+      "Eine Aktualisierung installierter Programme."
+    ],
+    "correct": 0,
+    "explanation": "POST steht für Power-On Self-Test. Dabei werden wichtige Hardware-Komponenten beim Start überprüft."
+  },
+  {
+    "question": "Was ist eine Partition auf einer Festplatte?",
+    "answers": [
+      "Ein physischer Lüfter.",
+      "Ein logisch abgegrenzter Speicherbereich eines Datenträgers.",
+      "Ein zusätzlicher Prozessor.",
+      "Eine verschlüsselte Internetverbindung."
+    ],
+    "correct": 1,
+    "explanation": "Ein Datenträger kann in mehrere logische Bereiche aufgeteilt werden, die als Partitionen bezeichnet werden."
+  },
+  {
+    "question": "Welche Aufgabe hat das Dateisystem NTFS unter Windows?",
+    "answers": [
+      "Es verwaltet die Speicherung und Organisation von Dateien auf einem Datenträger.",
+      "Es steuert ausschließlich die Grafikkarte.",
+      "Es stellt die Internetverbindung her.",
+      "Es ersetzt das UEFI."
+    ],
+    "correct": 0,
+    "explanation": "NTFS organisiert Dateien und Ordner und unterstützt unter anderem Zugriffsrechte und Dateikomprimierung."
+  },
+  {
+    "question": "Was ist der Zweck des virtuellen Arbeitsspeichers?",
+    "answers": [
+      "Er ersetzt den Prozessor.",
+      "Er stellt zusätzlichen virtuellen Speicher bereit, indem Teile des Speichers auf einem Datenträger genutzt werden.",
+      "Er verdoppelt automatisch den physischen RAM.",
+      "Er speichert ausschließlich Passwörter."
+    ],
+    "correct": 1,
+    "explanation": "Betriebssysteme können Teile des Speichers auf einem Datenträger auslagern. Dieser ist deutlich langsamer als echter RAM."
+  },
+  {
+    "question": "Warum kann eine CPU mit höherem Takt nicht automatisch jede andere CPU übertreffen?",
+    "answers": [
+      "Weil nur die Farbe der CPU entscheidend ist.",
+      "Weil auch Architektur, Kernanzahl, Cache und Arbeitslast eine Rolle spielen.",
+      "Weil der Takt bei modernen Prozessoren keine Bedeutung hat.",
+      "Weil jede CPU unabhängig vom Modell gleich schnell arbeitet."
+    ],
+    "correct": 1,
+    "explanation": "Die Leistung hängt von mehreren Faktoren ab. Der Takt allein erlaubt keinen zuverlässigen Vergleich."
+  },
+  {
+    "question": "Welche Funktion erfüllt der CPU-Cache?",
+    "answers": [
+      "Er speichert häufig benötigte Daten und Befehle besonders schnell zwischen.",
+      "Er sichert Dateien dauerhaft auf einer Festplatte.",
+      "Er kühlt den Prozessor aktiv.",
+      "Er verbindet den Computer mit dem WLAN."
+    ],
+    "correct": 0,
+    "explanation": "Der Cache ist ein sehr schneller Speicher nahe an der CPU und reduziert Zugriffe auf langsamere Speicherbereiche."
+  },
+  {
+    "question": "Was bedeutet RAID 1?",
+    "answers": [
+      "Daten werden auf zwei Datenträgern gespiegelt.",
+      "Daten werden grundsätzlich komprimiert.",
+      "Zwei Prozessoren werden miteinander verbunden.",
+      "Ein Datenträger wird in zwei Partitionen geteilt."
+    ],
+    "correct": 0,
+    "explanation": "RAID 1 speichert identische Daten auf mehreren Datenträgern. Fällt ein Laufwerk aus, können die Daten auf dem anderen weiterhin verfügbar sein. RAID ersetzt jedoch kein Backup."
+  },
+  {
+    "question": "Welche Aussage über RAID 0 ist richtig?",
+    "answers": [
+      "Es bietet automatisch Schutz vor Datenverlust.",
+      "Daten werden auf mehrere Laufwerke verteilt, wodurch die Leistung steigen kann.",
+      "Es erstellt automatisch Sicherungskopien.",
+      "Es funktioniert ausschließlich mit USB-Sticks."
+    ],
+    "correct": 1,
+    "explanation": "RAID 0 verteilt Daten auf mehrere Laufwerke. Es bietet aber keine Redundanz: Der Ausfall eines Laufwerks kann zum Verlust des gesamten Verbunds führen."
+  },
+  {
+    "question": "Was versteht man unter einer MAC-Adresse?",
+    "answers": [
+      "Eine Hardware-Adresse einer Netzwerkschnittstelle.",
+      "Die Internetadresse einer Webseite.",
+      "Das Passwort eines Routers.",
+      "Die Seriennummer des Betriebssystems."
+    ],
+    "correct": 0,
+    "explanation": "Eine MAC-Adresse identifiziert eine Netzwerkschnittstelle auf der Sicherungsschicht eines lokalen Netzwerks."
+  },
+  {
+    "question": "Welche Aufgabe übernimmt DHCP in einem Netzwerk?",
+    "answers": [
+      "Es verschlüsselt sämtliche Dateien.",
+      "Es vergibt Netzwerk-Konfigurationen wie IP-Adressen automatisch.",
+      "Es beschleunigt den Prozessor.",
+      "Es ersetzt den Router."
+    ],
+    "correct": 1,
+    "explanation": "DHCP ermöglicht die automatische Vergabe von IP-Adressen und weiteren Netzwerkeinstellungen."
+  },
+  {
+    "question": "Welche Aufgabe hat DNS?",
+    "answers": [
+      "Es übersetzt Domainnamen in zugehörige IP-Adressen.",
+      "Es verschlüsselt Festplatten.",
+      "Es verwaltet Benutzerrechte unter Windows.",
+      "Es steuert die Bildschirmauflösung."
+    ],
+    "correct": 0,
+    "explanation": "DNS ermöglicht es, Namen wie beispiel.de in IP-Adressen aufzulösen."
+  },
+  {
+    "question": "Was ist der Unterschied zwischen TCP und UDP?",
+    "answers": [
+      "TCP bietet eine zuverlässige, verbindungsorientierte Übertragung; UDP arbeitet verbindungslos und ohne eigene Zustellgarantie.",
+      "UDP ist immer sicherer als TCP.",
+      "TCP wird ausschließlich für E-Mails verwendet.",
+      "Beide Protokolle haben exakt dieselbe Funktionsweise."
+    ],
+    "correct": 0,
+    "explanation": "TCP stellt unter anderem Reihenfolge und zuverlässige Zustellung sicher. UDP verzichtet auf solche Mechanismen zugunsten geringerer Protokollkomplexität."
+  },
+  {
+    "question": "Was beschreibt die Bandbreite einer Netzwerkverbindung?",
+    "answers": [
+      "Die maximale Datenmenge, die pro Zeiteinheit übertragen werden kann.",
+      "Die Anzahl der angeschlossenen Monitore.",
+      "Die Größe der Festplatte.",
+      "Die Entfernung zwischen Router und Computer."
+    ],
+    "correct": 0,
+    "explanation": "Bandbreite wird beispielsweise in Megabit pro Sekunde angegeben und beschreibt die mögliche Übertragungskapazität."
+  },
+  {
+    "question": "Was bedeutet Latenz in einem Netzwerk?",
+    "answers": [
+      "Die Verzögerung bei der Übertragung von Daten.",
+      "Die Speicherkapazität des Routers.",
+      "Die Anzahl der WLAN-Netze in der Umgebung.",
+      "Die maximale Bildschirmauflösung."
+    ],
+    "correct": 0,
+    "explanation": "Latenz beschreibt die Zeit, die Daten für die Übertragung benötigen. Niedrige Latenz ist beispielsweise bei Videokonferenzen und Online-Spielen wichtig."
+  },
+  {
+    "question": "Warum sollte ein Router regelmäßig Firmware-Updates erhalten?",
+    "answers": [
+      "Damit Sicherheitslücken geschlossen und Fehler behoben werden können.",
+      "Damit der Router automatisch mehr Anschlüsse bekommt.",
+      "Damit das WLAN-Passwort abgeschafft wird.",
+      "Damit angeschlossene Geräte keinen Strom mehr benötigen."
+    ],
+    "correct": 0,
+    "explanation": "Firmware-Updates können Sicherheitsprobleme beheben und die Stabilität des Routers verbessern."
+  },
+  {
+    "question": "Was ist eine Firewall?",
+    "answers": [
+      "Ein System, das Netzwerkverkehr anhand festgelegter Regeln kontrolliert.",
+      "Ein Programm zum Erstellen von Präsentationen.",
+      "Ein Ersatz für eine Festplatte.",
+      "Ein Gerät zur Kühlung des Prozessors."
+    ],
+    "correct": 0,
+    "explanation": "Eine Firewall überwacht und kontrolliert ein- und ausgehenden Netzwerkverkehr anhand definierter Regeln."
+  },
+  {
+    "question": "Was versteht man unter Verschlüsselung?",
+    "answers": [
+      "Daten werden in eine Form umgewandelt, die ohne passenden Schlüssel nicht sinnvoll lesbar ist.",
+      "Dateien werden grundsätzlich gelöscht.",
+      "Daten werden automatisch komprimiert.",
+      "Ein Computer wird ausgeschaltet."
+    ],
+    "correct": 0,
+    "explanation": "Verschlüsselung schützt Informationen davor, von Unbefugten gelesen zu werden."
+  },
+  {
+    "question": "Was ist der Unterschied zwischen symmetrischer und asymmetrischer Verschlüsselung?",
+    "answers": [
+      "Symmetrische Verschlüsselung nutzt denselben geheimen Schlüssel; asymmetrische Verfahren verwenden ein Schlüsselpaar.",
+      "Symmetrische Verschlüsselung funktioniert nur offline.",
+      "Asymmetrische Verschlüsselung benötigt grundsätzlich keinen Schlüssel.",
+      "Beide Verfahren sind identisch."
+    ],
+    "correct": 0,
+    "explanation": "Bei symmetrischen Verfahren wird derselbe Schlüssel zum Ver- und Entschlüsseln verwendet. Asymmetrische Verfahren arbeiten mit öffentlichem und privatem Schlüssel."
+  },
+  {
+    "question": "Was ist Ransomware?",
+    "answers": [
+      "Schadsoftware, die Daten beispielsweise verschlüsselt und Lösegeld fordert.",
+      "Ein Programm zur Datensicherung.",
+      "Ein Werkzeug zur Bildschirmaufnahme.",
+      "Eine harmlose Windows-Erweiterung."
+    ],
+    "correct": 0,
+    "explanation": "Ransomware kann Dateien oder ganze Systeme unzugänglich machen und anschließend Lösegeld verlangen."
+  },
+  {
+    "question": "Warum sind regelmäßige Backups nach der 3-2-1-Regel sinnvoll?",
+    "answers": [
+      "Drei Datenkopien, auf zwei unterschiedlichen Medien und eine davon an einem anderen Ort.",
+      "Drei Passwörter für zwei Benutzerkonten.",
+      "Drei Festplatten im selben Computer ohne weitere Sicherung.",
+      "Drei Betriebssysteme auf einer Partition."
+    ],
+    "correct": 0,
+    "explanation": "Die 3-2-1-Regel reduziert das Risiko, dass ein einzelner Schaden alle Sicherungskopien zerstört."
+  },
+  {
+    "question": "Was ist Virtualisierung?",
+    "answers": [
+      "Die Bereitstellung virtueller Computer oder Ressourcen auf einer physischen Hardware.",
+      "Das Umwandeln eines Monitors in einen Touchscreen.",
+      "Das automatische Löschen alter Dateien.",
+      "Eine Methode zum Erhöhen der WLAN-Reichweite."
+    ],
+    "correct": 0,
+    "explanation": "Virtualisierung ermöglicht es, mehrere virtuelle Systeme auf einer physischen Maschine zu betreiben."
+  },
+  {
+    "question": "Was ist eine virtuelle Maschine (VM)?",
+    "answers": [
+      "Ein softwarebasierter Computer, der virtuelle Hardware verwendet.",
+      "Ein besonders kleiner physischer Computer.",
+      "Ein zusätzliches Netzwerkkabel.",
+      "Ein Betriebssystem ohne Dateien."
+    ],
+    "correct": 0,
+    "explanation": "Eine VM verhält sich wie ein eigenständiger Computer und kann ein eigenes Betriebssystem ausführen."
+  },
+  {
+    "question": "Welche Aufgabe hat ein Hypervisor?",
+    "answers": [
+      "Er verwaltet und ermöglicht den Betrieb virtueller Maschinen.",
+      "Er schützt ausschließlich vor Spam-E-Mails.",
+      "Er ersetzt die Netzwerkkarte.",
+      "Er erstellt automatisch Backups auf USB-Sticks."
+    ],
+    "correct": 0,
+    "explanation": "Ein Hypervisor stellt virtuellen Maschinen Ressourcen wie Prozessorleistung, Speicher und virtuelle Geräte bereit."
+  },
+  {
+    "question": "Was beschreibt das Prinzip der geringsten Rechte (Least Privilege)?",
+    "answers": [
+      "Benutzer und Programme erhalten nur die Berechtigungen, die sie tatsächlich benötigen.",
+      "Alle Benutzer erhalten Administratorrechte.",
+      "Passwörter werden für alle Konten gleich festgelegt.",
+      "Programme dürfen grundsätzlich auf alle Dateien zugreifen."
+    ],
+    "correct": 0,
+    "explanation": "Weniger Berechtigungen verringern das Risiko, dass Fehler oder Schadsoftware weitreichende Schäden verursachen."
+  },
+  {
+    "question": "Was ist der Zweck eines Wiederherstellungspunkts unter Windows?",
+    "answers": [
+      "Bestimmte Systemdateien und Einstellungen können auf einen früheren Zustand zurückgesetzt werden.",
+      "Alle persönlichen Dateien werden automatisch auf eine Cloud kopiert.",
+      "Der Arbeitsspeicher wird dauerhaft vergrößert.",
+      "Das WLAN wird auf Werkseinstellungen gesetzt."
+    ],
+    "correct": 0,
+    "explanation": "Ein Wiederherstellungspunkt kann helfen, Systemprobleme nach Änderungen rückgängig zu machen. Er ist kein vollständiges Backup persönlicher Dateien."
+  },
+  {
+    "question": "Was ist ein Engpass (Bottleneck) bei der Computerleistung?",
+    "answers": [
+      "Eine Komponente begrenzt die Gesamtleistung eines Systems.",
+      "Ein Programm wird automatisch doppelt gestartet.",
+      "Der Computer besitzt zu viele USB-Anschlüsse.",
+      "Die Festplatte enthält zu viele Ordner."
+    ],
+    "correct": 0,
+    "explanation": "Ein Engpass entsteht, wenn eine Komponente die Leistung des Gesamtsystems begrenzt, beispielsweise eine zu langsame Festplatte."
+  },
+  {
+    "question": "Warum kann eine Überhitzung des Prozessors die Leistung verringern?",
+    "answers": [
+      "Der Prozessor kann seine Taktfrequenz reduzieren, um sich vor zu hoher Temperatur zu schützen.",
+      "Der Prozessor löscht dann automatisch das Betriebssystem.",
+      "Der Arbeitsspeicher wird dadurch dauerhaft deaktiviert.",
+      "Die Grafikkarte wird automatisch entfernt."
+    ],
+    "correct": 0,
+    "explanation": "Dieses Verhalten wird thermisches Drosseln oder Thermal Throttling genannt."
+  },
+  {
+    "question": "Ein Computer erhält automatisch keine gültige IP-Adresse und zeigt eine Adresse aus dem Bereich 169.254.x.x an. Was ist eine mögliche Ursache?",
+    "answers": [
+      "Der Computer konnte keine passende Adresse von einem DHCP-Server erhalten.",
+      "Der Prozessor ist zu langsam.",
+      "Der Monitor ist nicht richtig angeschlossen.",
+      "Die Festplatte ist vollständig belegt."
+    ],
+    "correct": 0,
+    "explanation": "Windows kann sich bei fehlgeschlagener DHCP-Zuweisung selbst eine APIPA-Adresse aus dem Bereich 169.254.0.0/16 geben."
+  }
+]
