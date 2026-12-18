@@ -1,0 +1,344 @@
+
+[
+  {
+    "question": "Was beschreibt NUMA bei modernen Mehrprozessorsystemen?",
+    "answers": [
+      "Jeder Prozessor besitzt einen eigenen lokalen Speicherbereich mit unterschiedlicher Zugriffslatenz",
+      "Alle Prozessoren greifen grundsätzlich mit identischer Geschwindigkeit auf denselben Speicher zu",
+      "Der Arbeitsspeicher wird ausschließlich über virtuelle Maschinen bereitgestellt",
+      "Prozessoren teilen sich einen einzigen Cache ohne getrennte Speicherbereiche"
+    ],
+    "correct": 0,
+    "explanation": "NUMA steht für Non-Uniform Memory Access. Der Zugriff auf lokalen Speicher ist typischerweise schneller als auf Speicher eines anderen Prozessors."
+  },
+  {
+    "question": "Welche Aufgabe erfüllt die MMU eines Prozessors?",
+    "answers": [
+      "Sie verwaltet die Drehzahl angeschlossener Lüfter",
+      "Sie übersetzt virtuelle in physische Speicheradressen",
+      "Sie verschlüsselt sämtliche Daten auf der Festplatte",
+      "Sie steuert die Kommunikation zwischen Netzwerkroutern"
+    ],
+    "correct": 1,
+    "explanation": "Die Memory Management Unit übersetzt Speicheradressen und unterstützt unter anderem Speicherschutz und Speicherverwaltung."
+  },
+  {
+    "question": "Was ist ein TLB im Zusammenhang mit der Speicherverwaltung?",
+    "answers": [
+      "Ein Zwischenspeicher für häufig verwendete Netzwerkpakete",
+      "Ein Controller für den Datenaustausch mit SSDs",
+      "Ein Cache für bereits übersetzte virtuelle Speicheradressen",
+      "Ein Verfahren zur automatischen Prozessorübertaktung"
+    ],
+    "correct": 2,
+    "explanation": "Der Translation Lookaside Buffer speichert kürzlich verwendete Adressübersetzungen und beschleunigt dadurch Speicherzugriffe."
+  },
+  {
+    "question": "Was beschreibt die ECC-Funktion eines Arbeitsspeichers?",
+    "answers": [
+      "Sie erhöht grundsätzlich die Taktfrequenz des Speichers",
+      "Sie komprimiert Daten vor dem Schreiben in den RAM",
+      "Sie verteilt Speicherzugriffe auf mehrere Prozessoren",
+      "Sie erkennt und korrigiert bestimmte Speicherfehler"
+    ],
+    "correct": 3,
+    "explanation": "ECC steht für Error-Correcting Code. Je nach Implementierung können bestimmte Bitfehler erkannt und korrigiert werden."
+  },
+  {
+    "question": "Was ist der Zweck von Secure Boot?",
+    "answers": [
+      "Es überprüft digitale Signaturen von Startkomponenten",
+      "Es verhindert grundsätzlich jeden Zugriff auf USB-Geräte",
+      "Es verschlüsselt automatisch sämtliche Benutzerdateien",
+      "Es ersetzt die Anmeldung am Betriebssystem vollständig"
+    ],
+    "correct": 0,
+    "explanation": "Secure Boot überprüft beim Start die Vertrauenswürdigkeit signierter Bootkomponenten."
+  },
+  {
+    "question": "Welche Funktion übernimmt TPM 2.0?",
+    "answers": [
+      "Es stellt zusätzliche Rechenkerne für Anwendungen bereit",
+      "Es bietet geschützte Funktionen für kryptografische Schlüssel",
+      "Es übernimmt die automatische Vergabe von IP-Adressen",
+      "Es steuert die Datenübertragung zwischen CPU und RAM"
+    ],
+    "correct": 1,
+    "explanation": "Ein Trusted Platform Module kann kryptografische Schlüssel sicher speichern und Sicherheitsfunktionen unterstützen."
+  },
+  {
+    "question": "Was ist ein Kernel im Betriebssystem?",
+    "answers": [
+      "Ein Programm zur Verwaltung von Internetfavoriten",
+      "Ein Dienst für die automatische Datensicherung",
+      "Der zentrale Bestandteil zur Verwaltung von Systemressourcen",
+      "Eine grafische Oberfläche für installierte Anwendungen"
+    ],
+    "correct": 2,
+    "explanation": "Der Kernel verwaltet unter anderem Prozesse, Speicher, Geräte und grundlegende Systemfunktionen."
+  },
+  {
+    "question": "Was unterscheidet einen Prozess von einem Thread?",
+    "answers": [
+      "Ein Thread besitzt immer einen eigenen Kernel",
+      "Ein Prozess kann grundsätzlich nur einen Thread enthalten",
+      "Ein Thread läuft ausschließlich außerhalb des Arbeitsspeichers",
+      "Threads eines Prozesses teilen sich dessen Speicheradressraum"
+    ],
+    "correct": 3,
+    "explanation": "Threads eines Prozesses teilen sich viele Ressourcen, besitzen aber jeweils einen eigenen Ausführungskontext."
+  },
+  {
+    "question": "Was versteht man unter einem Race Condition?",
+    "answers": [
+      "Das Ergebnis hängt von der zeitlichen Reihenfolge paralleler Zugriffe ab",
+      "Ein Prozessor erreicht wegen Hitze seine maximale Taktfrequenz",
+      "Ein Netzwerkpaket wird auf dem Übertragungsweg verschlüsselt",
+      "Ein Datenträger verteilt Dateien automatisch auf mehrere Partitionen"
+    ],
+    "correct": 0,
+    "explanation": "Eine Race Condition entsteht, wenn das Ergebnis von nicht ausreichend synchronisierten Zugriffen abhängt."
+  },
+  {
+    "question": "Welche Aufgabe hat ein Mutex in der Programmierung?",
+    "answers": [
+      "Er beschleunigt die Datenübertragung zwischen Netzwerken",
+      "Er schützt gemeinsam genutzte Ressourcen vor parallelen Zugriffen",
+      "Er speichert Programmcode dauerhaft auf einem Datenträger",
+      "Er übersetzt Quellcode automatisch in Maschinensprache"
+    ],
+    "correct": 1,
+    "explanation": "Ein Mutex sorgt dafür, dass ein geschützter Bereich jeweils nur von einem Thread gleichzeitig betreten wird."
+  },
+  {
+    "question": "Was bedeutet Deadlock bei mehreren Prozessen?",
+    "answers": [
+      "Ein Prozess verbraucht dauerhaft zu wenig Arbeitsspeicher",
+      "Ein Betriebssystem startet mehrere Prozesse gleichzeitig",
+      "Prozesse warten gegenseitig auf Ressourcen und kommen nicht weiter",
+      "Ein Datenträger kann keine zusätzlichen Dateien mehr aufnehmen"
+    ],
+    "correct": 2,
+    "explanation": "Ein Deadlock entsteht, wenn Prozesse aufeinander warten und dadurch dauerhaft blockiert bleiben."
+  },
+  {
+    "question": "Was ist ein Container im Unterschied zu einer virtuellen Maschine?",
+    "answers": [
+      "Ein Container benötigt grundsätzlich eine eigene Firmware",
+      "Ein Container besitzt immer einen vollständig eigenen Kernel",
+      "Ein Container emuliert grundsätzlich eine komplette Hardwareplattform",
+      "Ein Container teilt sich normalerweise den Kernel des Hostsystems"
+    ],
+    "correct": 3,
+    "explanation": "Container isolieren Anwendungen und Prozesse, teilen sich aber normalerweise den Kernel des Hostsystems."
+  },
+  {
+    "question": "Was ist ein Type-1-Hypervisor?",
+    "answers": [
+      "Ein Hypervisor, der direkt auf der Hardware ausgeführt wird",
+      "Ein Hypervisor, der ausschließlich als Browser-Erweiterung läuft",
+      "Ein Hypervisor, der nur innerhalb eines Containers arbeitet",
+      "Ein Hypervisor, der zwingend ein zweites Betriebssystem benötigt"
+    ],
+    "correct": 0,
+    "explanation": "Ein Type-1-Hypervisor läuft direkt auf der Hardware und wird auch Bare-Metal-Hypervisor genannt."
+  },
+  {
+    "question": "Welche Aufgabe hat VLAN-Tagging nach IEEE 802.1Q?",
+    "answers": [
+      "Es verschlüsselt den gesamten Datenverkehr eines Switches",
+      "Es kennzeichnet Ethernet-Frames mit einer VLAN-Zuordnung",
+      "Es weist angeschlossenen Geräten automatisch IP-Adressen zu",
+      "Es verhindert sämtliche Broadcasts innerhalb eines Netzwerks"
+    ],
+    "correct": 1,
+    "explanation": "IEEE 802.1Q ergänzt Ethernet-Frames um ein VLAN-Tag, damit Switches VLAN-Zugehörigkeiten erkennen können."
+  },
+  {
+    "question": "Was verhindert das Spanning Tree Protocol (STP)?",
+    "answers": [
+      "Die automatische Vergabe doppelter IP-Adressen",
+      "Die Verschlüsselung zwischen zwei Netzwerkroutern",
+      "Schleifen in vermaschten Layer-2-Netzwerken",
+      "Den Zugriff unbekannter Geräte auf einen DNS-Server"
+    ],
+    "correct": 2,
+    "explanation": "STP erkennt redundante Layer-2-Verbindungen und blockiert geeignete Pfade, um Schleifen zu vermeiden."
+  },
+  {
+    "question": "Welche Aufgabe erfüllt ARP in einem IPv4-LAN?",
+    "answers": [
+      "Es übersetzt Domainnamen in öffentliche IP-Adressen",
+      "Es verschlüsselt Datenpakete zwischen zwei Routern",
+      "Es ermittelt die verfügbare Bandbreite einer Verbindung",
+      "Es ordnet IPv4-Adressen den MAC-Adressen im lokalen Netz zu"
+    ],
+    "correct": 3,
+    "explanation": "ARP ermittelt die MAC-Adresse, die zu einer IPv4-Adresse im lokalen Netzwerk gehört."
+  },
+  {
+    "question": "Was bedeutet CIDR bei der IP-Adressierung?",
+    "answers": [
+      "Eine flexible Schreibweise für Netzwerkpräfixe",
+      "Ein Verfahren zur Verschlüsselung von Netzwerkpaketen",
+      "Ein Protokoll zur automatischen Namensauflösung",
+      "Eine Methode zur Überwachung von Netzwerkverbindungen"
+    ],
+    "correct": 0,
+    "explanation": "CIDR ermöglicht die Angabe von Netzwerkpräfixen mit einer variablen Präfixlänge, beispielsweise /24."
+  },
+  {
+    "question": "Welche Aufgabe übernimmt BGP hauptsächlich?",
+    "answers": [
+      "Es verteilt IP-Adressen innerhalb eines Heimnetzwerks",
+      "Es tauscht Routinginformationen zwischen autonomen Systemen aus",
+      "Es verschlüsselt Daten zwischen Browser und Webserver",
+      "Es erkennt Hardwarefehler in Netzwerk-Switches"
+    ],
+    "correct": 1,
+    "explanation": "BGP ist ein Routingprotokoll, das vor allem zum Austausch von Routen zwischen autonomen Systemen im Internet dient."
+  },
+  {
+    "question": "Was ist der Zweck von DNSSEC?",
+    "answers": [
+      "Es beschleunigt grundsätzlich jede DNS-Anfrage",
+      "Es verschlüsselt automatisch sämtliche Webseiteninhalte",
+      "Es ermöglicht die kryptografische Prüfung von DNS-Daten",
+      "Es ersetzt die IP-Adressierung durch Domainnamen"
+    ],
+    "correct": 2,
+    "explanation": "DNSSEC ermöglicht die Prüfung der Authentizität und Integrität signierter DNS-Daten."
+  },
+  {
+    "question": "Was ist ein SYN-Flood-Angriff?",
+    "answers": [
+      "Ein Angriff durch manipulierte DNS-Antworten",
+      "Ein Angriff durch massenhaft gefälschte E-Mails",
+      "Ein Angriff durch verschlüsselte Dateien auf einem Server",
+      "Ein Angriff durch zahlreiche unvollständige TCP-Verbindungsanfragen"
+    ],
+    "correct": 3,
+    "explanation": "Bei einem SYN-Flood werden viele TCP-Verbindungsanfragen erzeugt, um Ressourcen des Zielsystems zu binden."
+  },
+  {
+    "question": "Was ist der Unterschied zwischen einem Hash und einer Verschlüsselung?",
+    "answers": [
+      "Ein Hash ist grundsätzlich nicht umkehrbar, Verschlüsselung ist entschlüsselbar",
+      "Ein Hash benötigt immer zwei Schlüssel, Verschlüsselung dagegen keinen",
+      "Ein Hash schützt nur Netzwerke, Verschlüsselung nur Festplatten",
+      "Ein Hash verändert ausschließlich Bilder, Verschlüsselung nur Texte"
+    ],
+    "correct": 0,
+    "explanation": "Kryptografische Hashfunktionen erzeugen einen Prüfwert und sind nicht zur Rückgewinnung der Originaldaten gedacht."
+  },
+  {
+    "question": "Wofür wird ein Salt beim Speichern von Passworthashes verwendet?",
+    "answers": [
+      "Damit Passwörter automatisch eine höhere Zeichenlänge erhalten",
+      "Damit gleiche Passwörter unterschiedliche Hashwerte erzeugen können",
+      "Damit Passwörter ohne weitere Prüfung entschlüsselt werden können",
+      "Damit mehrere Benutzer dasselbe Passwort sicher gemeinsam nutzen"
+    ],
+    "correct": 1,
+    "explanation": "Ein individueller Salt verhindert unter anderem, dass gleiche Passwörter zwangsläufig identische gespeicherte Hashwerte ergeben."
+  },
+  {
+    "question": "Was beschreibt Perfect Forward Secrecy?",
+    "answers": [
+      "Jede Verbindung verwendet dasselbe dauerhaft gespeicherte Sitzungspasswort",
+      "Private Schlüssel werden grundsätzlich öffentlich übertragen",
+      "Kompromittierte Langzeitschlüssel sollen alte Sitzungsschlüssel nicht offenlegen",
+      "Alle verschlüsselten Daten werden automatisch nach einer Stunde gelöscht"
+    ],
+    "correct": 2,
+    "explanation": "Perfect Forward Secrecy schützt vergangene Sitzungen, selbst wenn ein langfristiger Schlüssel später kompromittiert wird."
+  },
+  {
+    "question": "Welche Funktion erfüllt ein SIEM-System?",
+    "answers": [
+      "Es ersetzt die Netzwerkhardware eines Unternehmens",
+      "Es verteilt automatisch Benutzerrechte auf alle Rechner",
+      "Es komprimiert sämtliche Datenbankdateien eines Servers",
+      "Es sammelt und analysiert sicherheitsrelevante Ereignisse"
+    ],
+    "correct": 3,
+    "explanation": "SIEM-Systeme zentralisieren und analysieren Sicherheitsereignisse, um verdächtige Aktivitäten zu erkennen."
+  },
+  {
+    "question": "Was ist ein Zero-Day-Exploit?",
+    "answers": [
+      "Die Ausnutzung einer Schwachstelle, für die noch kein wirksamer Patch verfügbar ist",
+      "Ein Angriff, der ausschließlich am ersten Tag eines Monats stattfindet",
+      "Ein Schadprogramm, das nach genau einem Neustart verschwindet",
+      "Ein Sicherheitsupdate, das ohne Benutzerinteraktion installiert wird"
+    ],
+    "correct": 0,
+    "explanation": "Ein Zero-Day-Exploit nutzt eine Schwachstelle aus, bevor ein wirksamer Patch allgemein verfügbar ist."
+  },
+  {
+    "question": "Was ist eine Supply-Chain-Attacke im IT-Bereich?",
+    "answers": [
+      "Ein Angriff auf die Stromversorgung eines Rechenzentrums",
+      "Ein Angriff über kompromittierte Anbieter oder Softwarekomponenten",
+      "Ein Angriff durch überlastete Netzwerkverbindungen",
+      "Ein Angriff auf die Kühlung eines Serverraums"
+    ],
+    "correct": 1,
+    "explanation": "Bei Supply-Chain-Angriffen wird ein vertrauenswürdiger Zulieferer, Dienstleister oder Bestandteil der Softwarelieferkette kompromittiert."
+  },
+  {
+    "question": "Was ist der Zweck von Windows-Gruppenrichtlinien?",
+    "answers": [
+      "Sie verwalten ausschließlich die Bildschirmauflösung",
+      "Sie beschleunigen automatisch sämtliche Netzwerkverbindungen",
+      "Sie steuern zentral Benutzer- und Computereinstellungen",
+      "Sie ersetzen die Benutzerverwaltung einer Active-Directory-Domäne"
+    ],
+    "correct": 2,
+    "explanation": "Gruppenrichtlinien ermöglichen die zentrale Verwaltung von Einstellungen und Sicherheitsvorgaben in Windows-Umgebungen."
+  },
+  {
+    "question": "Welche Aufgabe hat Kerberos in einer Windows-Domäne?",
+    "answers": [
+      "Es verwaltet die Partitionierung von Serverfestplatten",
+      "Es verteilt automatisch Softwareupdates an Clients",
+      "Es verschlüsselt sämtliche Dateien auf Domänencontrollern",
+      "Es ermöglicht eine ticketbasierte Authentifizierung"
+    ],
+    "correct": 3,
+    "explanation": "Kerberos ist ein Authentifizierungsprotokoll, das mit Tickets arbeitet und häufig in Windows-Domänen eingesetzt wird."
+  },
+  {
+    "question": "Was ist der Zweck von PowerShell Remoting?",
+    "answers": [
+      "Die Verwaltung und Ausführung von Befehlen auf entfernten Systemen",
+      "Die grafische Fernsteuerung eines Monitors ohne Netzwerk",
+      "Die automatische Reparatur defekter Prozessoren",
+      "Die Verschlüsselung lokaler Dateien ohne Benutzerkonto"
+    ],
+    "correct": 0,
+    "explanation": "PowerShell Remoting ermöglicht die Ausführung von Befehlen und Skripten auf entfernten Windows-Systemen."
+  },
+  {
+    "question": "Was beschreibt RPO im Notfall- und Wiederherstellungsmanagement?",
+    "answers": [
+      "Die maximal zulässige Dauer eines Systemneustarts",
+      "Den maximal akzeptablen Datenverlust in zeitlicher Hinsicht",
+      "Die erforderliche Anzahl redundanter Netzwerkverbindungen",
+      "Die minimale Geschwindigkeit einer Backup-Verbindung"
+    ],
+    "correct": 1,
+    "explanation": "RPO steht für Recovery Point Objective und beschreibt, wie weit Daten im Wiederherstellungsfall zurückliegen dürfen."
+  },
+  {
+    "question": "Was beschreibt RTO im Notfall- und Wiederherstellungsmanagement?",
+    "answers": [
+      "Die maximal erlaubte Größe einer Sicherungsdatei",
+      "Die Anzahl der verfügbaren Wiederherstellungspunkte",
+      "Die angestrebte maximale Zeit bis zur Wiederherstellung eines Dienstes",
+      "Die Zeitspanne zwischen zwei automatischen Passwortänderungen"
+    ],
+    "correct": 2,
+    "explanation": "RTO steht für Recovery Time Objective und beschreibt die angestrebte Zeit, innerhalb der ein Dienst wieder verfügbar sein soll."
+  }
+]
