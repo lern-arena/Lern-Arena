@@ -1,183 +1,182 @@
-
 [
   {
-    "question": "Wofür steht die Abkürzung CPU?",
-    "answers": ["Central Processing Unit", "Computer Personal Unit", "Central Program Utility", "Control Processing User"],
+    "question": "Welche Aufgabe übernimmt die CPU?",
+    "answers": ["Sie speichert Dateien dauerhaft", "Sie verarbeitet Befehle und Daten", "Sie zeigt Bilder auf dem Monitor", "Sie verbindet den PC mit dem WLAN"],
+    "correct": 1,
+    "explanation": "Die CPU ist der Prozessor und verarbeitet Befehle und Daten."
+  },
+  {
+    "question": "Wofür wird der Arbeitsspeicher (RAM) verwendet?",
+    "answers": ["Für kurzfristig benötigte Daten", "Für die dauerhafte Dateisicherung", "Für die Ausgabe von Tönen", "Für die Verbindung zum Internet"],
     "correct": 0,
-    "explanation": "Die CPU ist der Prozessor. Sie verarbeitet Befehle und steuert viele Abläufe im Computer."
+    "explanation": "Im RAM liegen Daten und Programme, die gerade verwendet werden."
   },
   {
-    "question": "Welche Aufgabe hat der Arbeitsspeicher (RAM)?",
-    "answers": ["Er speichert Daten dauerhaft.", "Er speichert Daten und Programme vorübergehend während der Nutzung.", "Er druckt Dokumente aus.", "Er verbindet den Computer mit dem Internet."],
-    "correct": 1,
-    "explanation": "Der RAM ist ein kurzfristiger Speicher. Sein Inhalt geht beim Ausschalten normalerweise verloren."
-  },
-  {
-    "question": "Welches Gerät gehört zur Eingabe eines Computers?",
-    "answers": ["Monitor", "Lautsprecher", "Tastatur", "Drucker"],
+    "question": "Welches Gerät ist ein Eingabegerät?",
+    "answers": ["Ein Bildschirm zur Anzeige", "Ein Lautsprecher für Töne", "Eine Tastatur zur Texteingabe", "Ein Drucker für Dokumente"],
     "correct": 2,
-    "explanation": "Mit der Tastatur gibst du beispielsweise Texte und Befehle in den Computer ein."
+    "explanation": "Mit der Tastatur gibst du Daten und Befehle in den Computer ein."
   },
   {
-    "question": "Welche Aufgabe hat eine Festplatte oder SSD?",
-    "answers": ["Sie zeigt Bilder an.", "Sie speichert Dateien und Programme dauerhaft.", "Sie kühlt den Prozessor.", "Sie steuert die Maus."],
-    "correct": 1,
-    "explanation": "Festplatten und SSDs speichern Daten dauerhaft, auch wenn der Computer ausgeschaltet ist."
+    "question": "Was ist eine SSD?",
+    "answers": ["Ein Gerät zur Tonwiedergabe", "Ein Programm zur Bildbearbeitung", "Ein Anschluss für Bildschirme", "Ein schneller Datenspeicher"],
+    "correct": 3,
+    "explanation": "Eine SSD speichert Daten dauerhaft und arbeitet ohne bewegliche Teile."
   },
   {
     "question": "Was ist ein Betriebssystem?",
-    "answers": ["Ein Programm zum Schreiben von Briefen", "Eine Art Computermaus", "Die grundlegende Software, die den Computer verwaltet", "Ein Anschluss für USB-Geräte"],
+    "answers": ["Ein Programm zum Schreiben", "Die grundlegende Software eines Computers", "Ein Gerät zur Datensicherung", "Ein Anschluss für externe Geräte"],
+    "correct": 1,
+    "explanation": "Das Betriebssystem verwaltet die Hardware und ermöglicht die Nutzung von Programmen."
+  },
+  {
+    "question": "Wofür steht die Abkürzung USB?",
+    "answers": ["Universal Serial Bus", "United System Backup", "User Storage Base", "Universal Software Board"],
+    "correct": 0,
+    "explanation": "USB ist ein verbreiteter Standard zum Verbinden von Geräten und Übertragen von Daten."
+  },
+  {
+    "question": "Welche Aufgabe hat ein Monitor?",
+    "answers": ["Er speichert Programme dauerhaft", "Er verarbeitet alle Rechenbefehle", "Er zeigt Informationen und Bilder an", "Er schützt den Computer vor Viren"],
     "correct": 2,
-    "explanation": "Ein Betriebssystem wie Windows verwaltet die Hardware und ermöglicht es, Programme auszuführen."
+    "explanation": "Der Monitor ist ein Ausgabegerät und stellt Inhalte sichtbar dar."
   },
   {
-    "question": "Wofür wird ein USB-Anschluss verwendet?",
-    "answers": ["Zum Anschließen von Geräten und Übertragen von Daten", "Nur zum Einschalten des Computers", "Zum Erhöhen der Bildschirmhelligkeit", "Zum Reinigen des Computers"],
-    "correct": 0,
-    "explanation": "Über USB können beispielsweise Tastaturen, Mäuse und USB-Sticks angeschlossen werden."
+    "question": "Was macht ein Drucker?",
+    "answers": ["Er verbindet Geräte drahtlos", "Er speichert Dateien im Internet", "Er verarbeitet Texte und Zahlen", "Er gibt digitale Inhalte auf Papier aus"],
+    "correct": 3,
+    "explanation": "Ein Drucker bringt digitale Dokumente auf Papier."
   },
   {
-    "question": "Was ist ein Monitor?",
-    "answers": ["Ein Speichermedium", "Ein Ausgabegerät zur Anzeige von Bildern und Texten", "Ein Prozessor", "Ein Netzwerkanschluss"],
+    "question": "Warum sollte man einen Computer herunterfahren?",
+    "answers": ["Damit alle Dateien automatisch gelöscht werden", "Damit das System ordnungsgemäß beendet wird", "Damit der Bildschirm heller leuchtet", "Damit der Arbeitsspeicher dauerhaft größer wird"],
     "correct": 1,
-    "explanation": "Der Monitor zeigt die grafische Ausgabe des Computers an."
+    "explanation": "Beim ordentlichen Herunterfahren werden laufende Prozesse beendet und Daten gesichert."
   },
   {
-    "question": "Welche Aufgabe hat ein Drucker?",
-    "answers": ["Er verarbeitet Berechnungen.", "Er speichert Passwörter.", "Er gibt digitale Inhalte auf Papier aus.", "Er verbindet Computer miteinander."],
+    "question": "Wofür benutzt man eine Computermaus?",
+    "answers": ["Zum Steuern des Mauszeigers", "Zum Speichern großer Datenmengen", "Zum Abspielen von Musikdateien", "Zum Verbinden mit dem Internet"],
+    "correct": 0,
+    "explanation": "Mit der Maus bewegst du den Zeiger und wählst Elemente aus."
+  },
+  {
+    "question": "Was gehört zur Hardware?",
+    "answers": ["Ein installiertes Textprogramm", "Ein gespeichertes Foto", "Eine physische Computerkomponente", "Ein Betriebssystem auf dem PC"],
     "correct": 2,
-    "explanation": "Ein Drucker gibt beispielsweise Texte, Bilder und Dokumente auf Papier aus."
+    "explanation": "Hardware bezeichnet alle anfassbaren Bestandteile eines Computers."
   },
   {
-    "question": "Was bedeutet es, einen Computer herunterzufahren?",
-    "answers": ["Alle Dateien werden gelöscht.", "Der Computer wird ordnungsgemäß ausgeschaltet.", "Der Bildschirm wird vergrößert.", "Das Internet wird schneller."],
+    "question": "Was bezeichnet man als Software?",
+    "answers": ["Ein Kabel für den Bildschirm", "Ein Bauteil im Computergehäuse", "Ein Anschluss für USB-Geräte", "Programme und digitale Anwendungen"],
+    "correct": 3,
+    "explanation": "Software umfasst Programme und Anwendungen, die auf einem Gerät ausgeführt werden."
+  },
+  {
+    "question": "Wofür ist ein USB-Stick geeignet?",
+    "answers": ["Zum Erhöhen der Bildschirmauflösung", "Zum Speichern und Transportieren von Dateien", "Zum Kühlen des Prozessors", "Zum Ersetzen des Betriebssystems"],
     "correct": 1,
-    "explanation": "Beim Herunterfahren werden laufende Programme beendet und das Betriebssystem fährt den Computer kontrolliert herunter."
+    "explanation": "Ein USB-Stick ist ein tragbarer Datenspeicher."
   },
   {
-    "question": "Welche dieser Komponenten ist ein Eingabegerät?",
-    "answers": ["Maus", "Monitor", "Lautsprecher", "Beamer"],
+    "question": "Was bedeutet WLAN?",
+    "answers": ["Ein drahtloses lokales Netzwerk", "Ein besonders schneller USB-Anschluss", "Ein Programm zur Dateiverwaltung", "Ein Gerät zur Stromversorgung"],
     "correct": 0,
-    "explanation": "Mit der Maus kannst du den Mauszeiger bewegen, klicken und Elemente auswählen."
+    "explanation": "WLAN ermöglicht eine Netzwerkverbindung ohne Netzwerkkabel."
   },
   {
-    "question": "Was versteht man unter Hardware?",
-    "answers": ["Alle Programme eines Computers", "Die physischen Bestandteile eines Computers", "Eine Internetverbindung", "Eine Art Betriebssystem"],
-    "correct": 1,
-    "explanation": "Hardware bezeichnet alle Teile, die man anfassen kann, zum Beispiel Tastatur, Monitor und Prozessor."
-  },
-  {
-    "question": "Was versteht man unter Software?",
-    "answers": ["Die Gehäusefarbe eines Computers", "Die Kabel eines Computers", "Programme und Anwendungen eines Computers", "Den Bildschirm"],
+    "question": "Wozu dienen Ordner auf einem Computer?",
+    "answers": ["Sie erhöhen die Rechengeschwindigkeit", "Sie schützen vor Stromausfällen", "Sie helfen beim Organisieren von Dateien", "Sie verbessern die Internetverbindung"],
     "correct": 2,
-    "explanation": "Software sind Programme und Anwendungen, die auf einem Computer ausgeführt werden."
+    "explanation": "Ordner helfen dabei, Dateien übersichtlich zu sortieren."
   },
   {
-    "question": "Wofür benötigt man eine Computermaus?",
-    "answers": ["Zum Bewegen des Mauszeigers und Auswählen von Elementen", "Zum Speichern von Dateien", "Zum Drucken von Dokumenten", "Zum Einschalten des WLANs"],
+    "question": "Welches Dateiformat wird häufig für Fotos verwendet?",
+    "answers": ["TXT", "EXE", "MP3", "JPG"],
+    "correct": 3,
+    "explanation": "JPG ist ein verbreitetes Bildformat für Fotos."
+  },
+  {
+    "question": "Was ist ein Webbrowser?",
+    "answers": ["Ein Gerät zur Datensicherung", "Ein Programm zum Öffnen von Webseiten", "Ein Bauteil für die Grafikberechnung", "Ein Dienst zum Versenden von Briefen"],
+    "correct": 1,
+    "explanation": "Ein Browser wie Firefox oder Chrome zeigt Webseiten an."
+  },
+  {
+    "question": "Wofür wird eine PDF-Datei häufig verwendet?",
+    "answers": ["Für Dokumente mit festem Layout", "Für Programme zur Systemsteuerung", "Für Musik und Tonaufnahmen", "Für ausführbare Installationsdateien"],
     "correct": 0,
-    "explanation": "Mit der Maus kannst du den Zeiger bewegen, klicken, markieren und Programme öffnen."
+    "explanation": "PDF eignet sich für Dokumente, deren Darstellung auf verschiedenen Geräten gleich bleiben soll."
   },
   {
-    "question": "Was ist ein USB-Stick?",
-    "answers": ["Ein Bildschirm", "Ein tragbares Speichermedium", "Ein Lautsprecher", "Ein Betriebssystem"],
-    "correct": 1,
-    "explanation": "Ein USB-Stick ist ein kleines Speichermedium, auf dem du Dateien transportieren und sichern kannst."
-  },
-  {
-    "question": "Was bedeutet die Abkürzung WLAN?",
-    "answers": ["Wireless Local Area Network", "Windows Local Access Name", "Wide Link Application Network", "Web Line Access Node"],
-    "correct": 0,
-    "explanation": "WLAN ist ein drahtloses lokales Netzwerk. Damit kannst du Geräte ohne Netzwerkkabel verbinden."
-  },
-  {
-    "question": "Was ist ein Ordner auf dem Computer?",
-    "answers": ["Ein Gerät zum Drucken", "Ein Speicherort zum Sortieren und Organisieren von Dateien", "Ein Programm zum Surfen", "Ein Teil des Monitors"],
-    "correct": 1,
-    "explanation": "In Ordnern kannst du Dateien übersichtlich ablegen und sortieren."
-  },
-  {
-    "question": "Welche Dateiendung gehört typischerweise zu einem Bild?",
-    "answers": [".mp3", ".jpg", ".exe", ".txt"],
-    "correct": 1,
-    "explanation": "Die Endung .jpg wird häufig für Bilddateien verwendet."
-  },
-  {
-    "question": "Was ist ein Browser?",
-    "answers": ["Ein Programm zum Surfen im Internet", "Ein Gerät zum Scannen", "Ein Speichermedium", "Ein Betriebssystem"],
-    "correct": 0,
-    "explanation": "Ein Browser wie Firefox, Chrome oder Edge ermöglicht dir den Zugriff auf Webseiten."
-  },
-  {
-    "question": "Wofür steht die Abkürzung PDF?",
-    "answers": ["Personal Data File", "Portable Document Format", "Program Document Folder", "Printed Data Form"],
-    "correct": 1,
-    "explanation": "PDF ist ein Dateiformat, mit dem Dokumente auf verschiedenen Geräten ähnlich dargestellt werden."
-  },
-  {
-    "question": "Was solltest du regelmäßig mit wichtigen Dateien machen?",
-    "answers": ["Sie umbenennen", "Sie löschen", "Eine Sicherungskopie erstellen", "Sie ausdrucken und danach löschen"],
+    "question": "Warum sollte man regelmäßig Backups erstellen?",
+    "answers": ["Damit Programme automatisch schneller starten", "Damit der Bildschirm länger hält", "Damit man Daten bei Verlust wiederherstellen kann", "Damit der Computer weniger Strom verbraucht"],
     "correct": 2,
-    "explanation": "Eine Sicherungskopie schützt wichtige Daten, falls das Original verloren geht oder beschädigt wird."
+    "explanation": "Backups sind Sicherungskopien wichtiger Daten."
   },
   {
-    "question": "Was ist ein Desktop bei einem Computer?",
-    "answers": ["Die Arbeitsoberfläche auf dem Bildschirm", "Der Prozessor", "Eine externe Festplatte", "Ein Druckertreiber"],
+    "question": "Was versteht man unter dem Desktop?",
+    "answers": ["Den Prozessor im Computer", "Den Speicherplatz einer Festplatte", "Die Rückseite eines Monitors", "Die Arbeitsoberfläche des Betriebssystems"],
+    "correct": 3,
+    "explanation": "Der Desktop ist die sichtbare Arbeitsoberfläche, auf der beispielsweise Symbole liegen."
+  },
+  {
+    "question": "Welche Aufgabe haben Lautsprecher?",
+    "answers": ["Sie geben Töne und Musik wieder", "Sie speichern Dokumente dauerhaft", "Sie steuern den Mauszeiger", "Sie verbinden den PC mit dem Router"],
     "correct": 0,
-    "explanation": "Der Desktop ist die Arbeitsoberfläche, auf der du beispielsweise Symbole, Dateien und Verknüpfungen findest."
-  },
-  {
-    "question": "Wofür wird ein Lautsprecher am Computer verwendet?",
-    "answers": ["Zum Eingeben von Texten", "Zur Wiedergabe von Tönen und Musik", "Zum Speichern von Bildern", "Zum Anzeigen von Webseiten"],
-    "correct": 1,
-    "explanation": "Lautsprecher geben den Ton des Computers wieder, zum Beispiel Musik oder Videos."
+    "explanation": "Lautsprecher sind Ausgabegeräte für Ton."
   },
   {
     "question": "Was ist ein Laptop?",
-    "answers": ["Ein tragbarer Computer", "Ein spezieller Drucker", "Ein Internetkabel", "Ein Computerprogramm"],
+    "answers": ["Ein stationärer Netzwerkdrucker", "Ein tragbarer Computer", "Ein externes Speichermedium", "Ein spezielles Computerprogramm"],
+    "correct": 1,
+    "explanation": "Ein Laptop ist ein mobiler Computer mit integriertem Bildschirm und Tastatur."
+  },
+  {
+    "question": "Warum sollte man eine Datei speichern?",
+    "answers": ["Damit der Computer automatisch ausgeht", "Damit die Datei im Internet erscheint", "Damit Änderungen dauerhaft erhalten bleiben", "Damit andere Programme geschlossen werden"],
+    "correct": 2,
+    "explanation": "Durch das Speichern bleiben Änderungen auch nach dem Schließen des Programms erhalten."
+  },
+  {
+    "question": "Was zeichnet ein sicheres Passwort aus?",
+    "answers": ["Es besteht nur aus dem Vornamen", "Es ist für alle Konten identisch", "Es enthält ausschließlich einfache Zahlen", "Es ist lang und schwer zu erraten"],
+    "correct": 3,
+    "explanation": "Lange, einzigartige Passwörter sind deutlich schwerer zu erraten."
+  },
+  {
+    "question": "Wozu dient ein Antivirenprogramm?",
+    "answers": ["Es erkennt und blockiert Schadsoftware", "Es verbessert automatisch die Bildqualität", "Es vergrößert den verfügbaren Speicher", "Es ersetzt das Betriebssystem vollständig"],
     "correct": 0,
-    "explanation": "Ein Laptop ist ein tragbarer Computer mit integriertem Bildschirm, Tastatur und Akku."
+    "explanation": "Sicherheitsprogramme helfen dabei, Schadsoftware zu erkennen und zu entfernen."
   },
   {
-    "question": "Was bedeutet es, eine Datei zu speichern?",
-    "answers": ["Die Datei wird dauerhaft an einem Speicherort abgelegt.", "Die Datei wird automatisch gelöscht.", "Der Computer wird ausgeschaltet.", "Die Datei wird ausgedruckt."],
+    "question": "Was passiert mit einer Datei im Papierkorb?",
+    "answers": ["Sie wird sofort auf eine DVD kopiert", "Sie kann häufig wiederhergestellt werden", "Sie wird automatisch per E-Mail verschickt", "Sie wird in ein anderes Format umgewandelt"],
+    "correct": 1,
+    "explanation": "Dateien im Papierkorb können normalerweise wiederhergestellt werden, solange er nicht geleert wurde."
+  },
+  {
+    "question": "Welches Gerät nimmt Sprache auf?",
+    "answers": ["Ein Monitor", "Ein Drucker", "Ein Mikrofon", "Ein Lautsprecher"],
+    "correct": 2,
+    "explanation": "Ein Mikrofon wandelt Schall in ein elektrisches beziehungsweise digitales Signal um."
+  },
+  {
+    "question": "Was bedeutet es, eine Datei herunterzuladen?",
+    "answers": ["Eine Datei vom Computer ins Internet senden", "Eine Datei auf dem Bildschirm vergrößern", "Eine Datei in einen Ordner verschieben", "Eine Datei aus dem Internet auf das Gerät übertragen"],
+    "correct": 3,
+    "explanation": "Beim Download werden Daten aus dem Internet auf dein Gerät übertragen."
+  },
+  {
+    "question": "Warum sind Software-Updates wichtig?",
+    "answers": ["Sie schließen Fehler und Sicherheitslücken", "Sie entfernen grundsätzlich alle persönlichen Dateien", "Sie machen eine Tastatur überflüssig", "Sie schalten den Computer dauerhaft schneller"],
     "correct": 0,
-    "explanation": "Beim Speichern werden deine Änderungen oder Inhalte auf einem Speichermedium abgelegt."
+    "explanation": "Updates verbessern Programme und schließen häufig bekannte Sicherheitslücken."
   },
   {
-    "question": "Was ist ein Passwort?",
-    "answers": ["Ein Name für einen Computer", "Eine geheime Zeichenfolge zum Schutz eines Zugangs", "Ein Dateiformat", "Eine Art USB-Anschluss"],
+    "question": "Was ist ein Dateiname?",
+    "answers": ["Die Größe des Arbeitsspeichers", "Die Bezeichnung einer gespeicherten Datei", "Die Seriennummer des Computers", "Die Geschwindigkeit einer Internetleitung"],
     "correct": 1,
-    "explanation": "Ein Passwort schützt Konten und Geräte vor unbefugtem Zugriff."
-  },
-  {
-    "question": "Was macht ein Virenschutzprogramm?",
-    "answers": ["Es verbessert die Bildschirmauflösung.", "Es hilft dabei, Schadsoftware zu erkennen und zu entfernen.", "Es druckt Dokumente.", "Es erstellt automatisch Präsentationen."],
-    "correct": 1,
-    "explanation": "Ein Virenschutzprogramm hilft, den Computer vor Schadsoftware zu schützen."
-  },
-  {
-    "question": "Was ist ein Papierkorb auf dem Computer?",
-    "answers": ["Ein Ordner für Musikdateien", "Ein Bereich, in dem gelöschte Dateien zunächst gesammelt werden", "Ein Programm zum Schreiben", "Ein Anschluss für Drucker"],
-    "correct": 1,
-    "explanation": "Gelöschte Dateien landen häufig zunächst im Papierkorb und können von dort wiederhergestellt werden."
-  },
-  {
-    "question": "Welche Aufgabe hat ein Mikrofon am Computer?",
-    "answers": ["Es nimmt Sprache und Geräusche auf.", "Es zeigt Bilder an.", "Es speichert Programme dauerhaft.", "Es kühlt den Computer."],
-    "correct": 0,
-    "explanation": "Ein Mikrofon nimmt Sprache und andere Geräusche auf, zum Beispiel bei Videotelefonaten."
-  },
-  {
-    "question": "Was ist ein Download?",
-    "answers": ["Das Hochladen einer Datei ins Internet", "Das Herunterladen einer Datei aus dem Internet auf ein Gerät", "Das Ausschalten des Computers", "Das Löschen eines Ordners"],
-    "correct": 1,
-    "explanation": "Beim Download wird eine Datei aus dem Internet auf deinen Computer oder ein anderes Gerät übertragen."
-  },
-  {
-    "question": "Warum sollte man den Computer regelmäßig aktualisieren?",
-    "answers": ["Damit die Tastatur größer wird", "Damit Programme und das Betriebssystem verbessert und Sicherheitslücken geschlossen werden", "Damit alle Dateien verschwinden", "Damit der Bildschirm automatisch ausgeschaltet wird"],
-    "correct": 1,
-    "explanation": "Updates bringen Verbesserungen und schließen häufig Sicherheitslücken."
+    "explanation": "Der Dateiname hilft dabei, eine Datei zu erkennen und wiederzufinden."
   }
 ]
